@@ -14,3 +14,5 @@ Right click to spawn the Boss (tip: You can also click the air or blocks far awa
 
 ## Air Spawn
 This is a special function allowing you to spawn mobs in the distance out of your reach, which means that you can right click with the spawner egg blocks far away, or even air, and the Boss will be spawned there!
+
+![p](https://i.imgur.com/yf2P4pf.png)
