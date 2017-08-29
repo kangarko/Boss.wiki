@@ -4,6 +4,8 @@ Skills are special abilities rapidly increasing the attractiveness of your serve
 
 ## Skills
 
+![img](https://i.imgur.com/4cr60JB.png)
+
 ### Arrow
 			> Suprize the player by shooting an arrow at him!
 			> You can add arrow potion effects.
@@ -40,7 +42,7 @@ Skills are special abilities rapidly increasing the attractiveness of your serve
 			> Pull distant players closer to the Boss!
 			> Editable radius and amount of players to teleport.
 
-## Throw
+### Throw
 			> Shoot the player into the skies!
 			> Customizable power.
 
