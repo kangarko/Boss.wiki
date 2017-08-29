@@ -1,6 +1,10 @@
 **About**
 * **[Home](Home)**
-* [Compatibility](Compatibility)
+
+**Learning**
+* **[What is Boss](What-is-Boss)**
+* **[Skills](Skills)**
+* **[Natural Spawning](Natural-Spawning)**
 
 **Basics**
 * [Installation](Installation)
@@ -9,6 +13,7 @@
 * [Permissions](Permissions)
 
 **Troubleshooting**
+* [Compatibility](Compatibility)
 * [Getting Help](Getting-Help-the-Right-Way)
 * [Use Right Encoding](Use-Right-Encoding)
 
