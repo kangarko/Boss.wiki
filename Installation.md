@@ -1,3 +1,5 @@
+![img](https://i.imgur.com/cfbDN1Q.png)
+
 The installation process is extremely intuitive and simple. 
 
 ---
