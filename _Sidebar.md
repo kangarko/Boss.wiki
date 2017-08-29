@@ -1,5 +1,5 @@
 **About**
-* **[Home](https://github.com/kangarko/ChatControl-Pro/wiki)**
+* **[Home](Home)**
 * [Compatibility](Compatibility)
 
 **Basics**
