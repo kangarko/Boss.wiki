@@ -49,4 +49,4 @@ Skills are special abilities rapidly increasing the attractiveness of your serve
 ### ...add new skills easily!
 With an easy-to-understand API, developers may create new skills within minutes! Possibilities are endless.
 
-See more at Each Boss can have unlimited amount of skills.
+See more at https://github.com/kangarko/Boss/wiki/Developer-API
