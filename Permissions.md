@@ -36,3 +36,11 @@ Perm: chatcontrol.commands.tools
 Info: Open the Tools menu with the "/boss tools" command.
 
 ````
+
+## Use
+Permissions to use the Boss plugin in-game.
+ 
+````yml
+Perm: chatcontrol.use.spawneregg
+Info: Use the Boss spawner egg.
+````
