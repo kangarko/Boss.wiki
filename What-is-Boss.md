@@ -46,3 +46,5 @@ There are so many options to customize the monsters by, that we're only listing 
   * Dropped items + drop chance for each item independently
   * Spawn reinforcements - summon other/more Bosses!
   * Strike lightning
+
+Sounds interesting? Check out [Skills](https://github.com/kangarko/Boss/wiki/Skills) or [Natural Spawning](https://github.com/kangarko/Boss/wiki/Natural-Spawning)!
