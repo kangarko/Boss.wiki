@@ -6,11 +6,12 @@ This page covers the configuration of settings.yml. You can also view the defaul
 
 After the installation, your Boss folder should look like this:
 
-![Boss Folder]()
+![Boss Folder](https://i.imgur.com/CGXvERe.png)
 
-* **logs/** - A folder containing logged swears, ads, rules violation, chat communication and more.
-* **rules/** - A folder storing all rules for individual game parts: global (for everything), for chat, books, signs, etc..
-* **settings.yml** - The main configuration file, see below.
+* **bosses/** - A folder containing individual settings for each Boss.
+* **skills/** - A folder storing settings for each Skill.
+* **data.db** - Internal database file. This is a machine-generated file, please do not modify.
+* **settings.yml** - The main configuration file.
 
 ## Automatic Update
 Boss updates your configuration automatically and seamlessly. However, due to how Bukkit handles the configuration, comments with # are removed when the file is updated. This is managed by Bukkit and there's nothing we can do about.
