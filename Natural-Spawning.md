@@ -23,6 +23,10 @@ On top of that, each Boss can be configured to only appear in certain regions.
 2. Right click a block to set the primary point, and left click a block to set the secondary region point.
 3. Run /boss region add <name>
 
+The selection is visualized so you always know how big the region is.
+![img](https://i.imgur.com/o2uYAwY.png)
+
+### Regions from Other Plugins
 In addition, the following third party plugins are supported seamlessly: Factions (Factions MCore, FactionsUUID, Factions 1.6, Factions One and LegacyFactions), Residence, Towny and WorldGuard.
 
 ![img](https://i.imgur.com/FLtsOeW.png)
