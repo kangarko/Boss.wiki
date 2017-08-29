@@ -7,7 +7,6 @@
 * [Configuration](Configuration)
 * [Commands](Commands)
 * [Permissions](Permissions)
-* [Localization](Localization)
 
 **Troubleshooting**
 * [Getting Help](Getting-Help-the-Right-Way)
