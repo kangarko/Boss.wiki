@@ -7,7 +7,8 @@ You can use Boss for various purposes as you'd like, such as:
 * Bosses in your Monster Arenas (or directly in a supported plugin [CoreArena](https://www.spigotmc.org/resources/42404/))
 * To challenge players out as they walk through the forest or in caves...
 * To obtain special keys to unlocks gates (Bosses can have custom drops that you drag directly to their inventory)
-* and much more! There is no limit!
+* Trolling your players...
+* and much more! **There is no limit!**
 
 ## Boss Properties
 There are so many options to customize the monsters by, that we're only listing the most interesting ones:
