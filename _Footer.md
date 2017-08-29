@@ -1,1 +1,1 @@
-BOSS © 2017 | All Rights Reserved.
+Boss © 2017 | All Rights Reserved.
