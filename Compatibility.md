@@ -31,3 +31,6 @@ You can run ChatControl Pro on the following Minecraft versions. Please note tha
 | 1.4.7 | Not supported. |
 | 1.3.2 | Not supported. |
 | 1.2.5 | Not supported. |
+
+## Required plugins
+Boss requires no plugins to run!
