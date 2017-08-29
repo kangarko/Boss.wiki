@@ -1,0 +1,48 @@
+Boss is a premium Spigot plugin that adds the possibility of creating custom monsters on your server. The custom monsters are called Bosses, and it is up to you how they behave or how they spawn. 
+
+## What Can be Boss Used for
+You can use Boss for various purposes as you'd like, such as:
+* Enhancing your Survival server's experience
+* Natural spawning of Bosses in your hardcore world
+* Bosses in your Monster Arenas (or directly in a supported plugin [CoreArena](https://www.spigotmc.org/resources/42404/))
+* To challenge players out as they walk through the forest or in caves...
+* To obtain special keys to unlocks gates (Bosses can have custom drops that you drag directly to their inventory)
+* and much more! There is no limit!
+
+## Boss Properties
+There are so many options to customize the monsters by, that we're only listing the most interesting ones:
+
+* Give the Boss a custom name
+* Edit Boss' health and maximum health
+* Set equipment to the Boss
+  * Item in the main hand
+  * Item in off hand
+  * Armor: Head, Chestplate, Leggings and Boots
+  * Set a drop chance for each equipment slot independently.
+* Edit potion effects
+  * Bosses may carry all potion effects, including those not available within the Creative Inventory such as Levitation or Jump.
+* Customize Minecraft attributes
+  * Attack damage
+  * Armor
+  * Zombie Spawn Reinforcements
+  * Knockback Resistance
+  * Movement Speed
+  * Follow Range
+  * Armor Toughness
+  * Max Health
+* Edit specific settings for the Boss type (different settings for Zombies, Slimes, Creepers, etc.)
+  * Glowing Box
+  * Invulnerable - God Mode
+  * No AI
+  * Gravity
+  * Can Pickup Items
+  * Silent
+  * Burns Under Sunlight
+  * Baby
+  * Slime Size
+  * Creeper Powered
+  * ...
+* Set what happens on Boss' death
+  * Dropped items + drop chance for each item independently
+  * Spawn reinforcements - summon other/more Bosses!
+  * Strike lightning
