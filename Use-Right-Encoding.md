@@ -1,3 +1,5 @@
+![img](https://i.imgur.com/o4pPTWv.png)
+
 ### Encoding is the way different characters are stored in your files. You have to use compatible encoding for your system.
 
 > WordPad or Notepad on Windows is known to cause issues
