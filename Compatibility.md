@@ -6,11 +6,11 @@ Boss is developed with stability and high performance in mind. It has been coded
 
 There are many variants of Bukkit which all do slightly different things that sometimes may be unexpected. Please view the list below to see if your version is compatible.
 
-* **Spigot** Supported, tested.
-* **PaperSpigot** Supported, tested.
-* **Craftbukkit** Works. Not recommended for 1.7.10 and above.
-* **(K)Cauldron** Not tested. May not be compatible.
-* **Other derivatives** Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.
+* **Spigot** - Supported, tested.
+* **PaperSpigot** - Supported, tested.
+* **Craftbukkit** - Works. Not recommended for 1.7.10 and above.
+* **(K)Cauldron** - Not tested. May not be compatible.
+* **Other derivatives** - Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.
 
 ## Java Version
 **Java 8** or newer version is required to run the plugin correctly. 
@@ -25,7 +25,7 @@ You can run ChatControl Pro on the following Minecraft versions. Please note tha
 | 1.10.x | Native. |
 | 1.9.x | Native. |
 | 1.8.x | Planned. |
-| 1.7.10 | Not supported. |
+| 1.7.10 | Planned. |
 | 1.6.4 | Not supported. |
 | 1.5.2 | Not supported. |
 | 1.4.7 | Not supported. |
