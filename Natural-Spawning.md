@@ -1,1 +1,28 @@
 ![img](https://i.imgur.com/rkAXikf.png)
+
+Imagine you are digging inside a dark cave, when a suddenly a Boss appears in front of you! Boss support Natural Spawning, so the Bosses you create may (and will!) appear in your worlds, at your will.
+
+## How it Works?
+When a monster of the same type is spawned naturally (e.g. Zombie, Skeleton, Wither, ...), there is a chance that it will be transformed into boss (that you configure - see below). This is called Boss Transformation.
+
+## Per-World Spawning
+Each world can have custom settings for how likely it is for a Boss to be transformed. Simply use your mouse to specify the transformation chance, per each world independently.
+
+![img](https://i.imgur.com/HvtRfRq.png)
+
+## Conditions
+We support spawning conditions such as time, lightning level, height (y-coordinate), thunder or rain. For the first three, you can set a range (for example only spawn Bosses between 32-64 y-level of your world).
+
+![img](https://i.imgur.com/SXL6WGC.png)
+
+## Regions
+On top of that, each Boss can be configured to only appear in certain regions. 
+
+### How to create a Boss region?
+1. Obtain a Region Tool via /boss tools
+2. Right click a block to set the primary point, and left click a block to set the secondary region point.
+3. Run /boss region add <name>
+
+In addition, the following third party plugins are supported seamlessly: Factions (Factions MCore, FactionsUUID, Factions 1.6, Factions One and LegacyFactions), Residence, Towny and WorldGuard.
+
+![img](https://i.imgur.com/FLtsOeW.png)
