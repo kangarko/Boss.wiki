@@ -6,11 +6,11 @@ Boss is developed with stability and high performance in mind. It has been coded
 
 There are many variants of Bukkit which all do slightly different things that sometimes may be unexpected. Please view the list below to see if your version is compatible.
 
-* **Spigot** (all versions listed below). Supported, tested.
-* **PaperSpigot** (all versions listed below). Supported, tested.
-* **Craftbukkit** (all versions listed below). Works. Not recommended for 1.7.10 and above.
+* **Spigot** Supported, tested.
+* **PaperSpigot** Supported, tested.
+* **Craftbukkit** Works. Not recommended for 1.7.10 and above.
 * **(K)Cauldron** Not tested. May not be compatible.
-* **Other derivatives** (on a compatible Minecraft version). Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.
+* **Other derivatives** Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.
 
 ## Java Version
 **Java 8** or newer version is required to run the plugin correctly. 
