@@ -1,3 +1,5 @@
+![img](https://i.imgur.com/8vkgwFp.png)
+
 If you have a question, or a bug to report, this page guides you on how to report them and get the quickest and most efficient response.
 
 # Reading Stack Traces
