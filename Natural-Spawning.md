@@ -18,7 +18,7 @@ We support spawning conditions such as time, lightning level, height (y-coordina
 ## Regions
 On top of that, each Boss can be configured to only appear in certain regions. 
 
-### How to create a Boss region?
+### How to Create a Boss Region?
 1. Obtain a Region Tool via /boss tools
 2. Right click a block to set the primary point, and left click a block to set the secondary region point.
 3. Run /boss region add <name>
