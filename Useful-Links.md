@@ -5,7 +5,7 @@ Here is a collection of useful web resources that will make it easier for you to
 * [Color Codes](http://minecraft.gamepedia.com/Formatting_codes). A list of all available color codes that you may use within this plugin.
 * [JSON Generator](http://minecraftjson.com). Very handy JSON generator for your chat that will produce interactive chat messages, for example with elements displaying on clicking or hovering on the message.
 
-## Plugins
+## Recommended Plugins
 * [BungeeChatAPI](https://www.spigotmc.org/resources/bungeechatapi.38379/). Required if you are running Minecraft 1.7.10 or older.
 * [CoreArena](https://www.spigotmc.org/resources/42404/). New generation of Monster Arena (a minigame) plugin with entire physical engine, skills, upgradable classes and many surprising new features.
 * [Confiscate](https://www.spigotmc.org/resources/37893/). Prevent duplication glitches, x-rayers, hackers or simply poor economy or abusive stuff taking control behind your back over your server.
