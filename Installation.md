@@ -1,10 +1,10 @@
 ![img](https://i.imgur.com/cfbDN1Q.png)
 
-The installation process is extremely intuitive and simple. 
+---
+#### Avoid using '/reload' or plugin managers like PlugMan. Those may cause issues and data loss. Always shut your server down when installing or updating plugins. 
+---
 
----
-### Avoid using '/reload' or plugin managers like PlugMan. Those may cause issues and data loss. Always shut your server down when installing or updating plugins. 
----
+The installation process is extremely intuitive and simple. 
 
 ## Installation
 1. **Once you've purchased Boss, download its latest release.**
