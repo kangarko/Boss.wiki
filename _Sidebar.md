@@ -1,4 +1,4 @@
-<p align="center"> <b>[Home](Home)</b></p>
+[<p align="center"> <b>Home</b></p>](Home)
 
 **About**
 * **[What is Boss](What-is-Boss)**
