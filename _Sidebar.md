@@ -1,7 +1,6 @@
-**About**
-* **[Home](Home)**
+**[Home](Home)**
 
-**Learning**
+**About**
 * **[What is Boss](What-is-Boss)**
 * **[Skills](Skills)**
 * **[Natural Spawning](Natural-Spawning)**
