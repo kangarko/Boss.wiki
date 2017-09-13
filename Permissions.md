@@ -46,3 +46,11 @@ Permissions to use the Boss plugin in-game.
 Perm: boss.use.spawneregg
 Info: Use the Boss spawner egg.
 ````
+
+## Notify
+Permissions to get various messages.
+ 
+````yml
+Perm: boss.notify.update
+Info: Receive update notifications in-game when you join.
+````
