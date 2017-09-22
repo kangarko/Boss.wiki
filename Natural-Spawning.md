@@ -2,8 +2,17 @@
 
 Imagine you are digging inside a dark cave, when a suddenly a Boss appears in front of you! Boss support Natural Spawning, so the Bosses you create may (and will!) appear in your worlds, at your will.
 
-## How it Works?
+## Natural Spawning
 When a monster of the same type is spawned naturally (e.g. Zombie, Skeleton, Wither, ...), there is a chance that it will be transformed into boss (that you configure - see below). This is called Boss Transformation.
+
+But there is a problem... what if your server does not have spawning enabled? What if you wish MORE Bosses?
+
+then ...
+
+## Timed Spawning
+Each time (you specify!) we scan your entire world and in each chunk (area 16*16 blocks) there is a (configurable) chances that an extra Boss will appear.
+
+#### NB! You must set Per-World spawning for this function, as well as all conditions below must be met for your Boss to appear.
 
 ## Per-World Spawning
 Each world can have custom settings for how likely it is for a Boss to be transformed. Simply use your mouse to specify the transformation chance, per each world independently.
