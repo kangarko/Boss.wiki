@@ -1,4 +1,4 @@
-![img](https://i.imgur.com/rH4vsNy.png)
+![img](https://i.imgur.com/zuDhrH4.png)
 Here is a collection of useful web resources that will make it easier for you to maintain both your server and your copy of this plugin.
 
 ## Minecraft
