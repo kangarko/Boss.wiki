@@ -16,7 +16,7 @@ There are many variants of Bukkit which all do slightly different things that so
 **Java 8** or newer version is required to run the plugin correctly. 
 
 ## Minecraft Version
-You can run ChatControl Pro on the following Minecraft versions. Please note that the `x` stands for any sub-version, for example 1.12.0 or 1.12.2.
+You can run Boss on the following Minecraft versions. Please note that the `x` stands for any sub-version, for example 1.12.0 or 1.12.2.
 
 | Minecraft Version | Compatibility |
 |:-:|---|
