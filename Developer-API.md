@@ -57,11 +57,11 @@ public final class SkillFireballExample extends BossSkill {
 		final ItemStack it = new ItemStack(Material.FIREBALL);
 		final ItemMeta m = it.getItemMeta();
 
-		m.setDisplayName("&fShoot Fireball");
+		m.setDisplayName("§fShoot Fireball");
 		m.setLore(Arrays.asList(
 				"",
-				"&rThe Boss will throw",
-				"&ra fireball on the player."
+				"§rThe Boss will throw",
+				"§ra fireball on the player."
 				));
 
 		it.setItemMeta(m);
