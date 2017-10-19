@@ -32,7 +32,7 @@ Many times it will tell what you need to do. Here for example, settings contains
 * Never edit configuration files on a running server.
 * Shut down the server before installing or updating plugins. Do not reload.
 * Run the **latest official version of Boss**.
-* Run the **newest Spigot** for your server version (last 1.9, or last 1.8.8 build, etc.) and BuildTools.
+* Run the **newest Spigot** for your server version (last 1.12.2, or last 1.8.9 build, etc.) and BuildTools.
 * Run the **correct (usually latest) versions of dependencies** (pay special attention to ProtocolLib, PowerNBT, Essentials or EssentialsX, and others)
 
 # What We Need to Know
