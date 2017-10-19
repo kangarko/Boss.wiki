@@ -5,7 +5,7 @@ Boss contains easy-to-understand developer API that allows you to find and track
 ![img](https://i.imgur.com/PhBOEin.png)
 
 ## Adding New Skills
-Creating new skills is a simple process that takes two steps. Firstly, you need to create the skill itself. Then, you need to register it within the plugin.
+Creating new skills is a simple process that takes two steps. Firstly, you need to create the skill itself. Then, you need to register it within the plugin. **They will appear in the Boss' menu automatically.**
 
 ### Creating a new Skill
 Please take a look at the example skill to understand how a Skill should be made:
