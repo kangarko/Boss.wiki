@@ -13,6 +13,7 @@
 
 **Troubleshooting**
 * [Compatibility](Compatibility)
+* [Common Issues](Common-Issues)
 * [Getting Help](Getting-Help-the-Right-Way)
 * [Use Right Encoding](Use-Right-Encoding)
 
