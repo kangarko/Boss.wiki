@@ -19,6 +19,9 @@ Each world can have custom settings for how likely it is for a Boss to be transf
 
 ![img](https://i.imgur.com/HvtRfRq.png)
 
+## Per-Biome Spawning
+Since Boss 1.3.0, you can configure the exact biomes and a chance for a Boss to spawn in each one.
+
 ## Conditions
 We support spawning conditions such as time, lightning level, height (y-coordinate), thunder or rain. For the first three, you can set a range (for example only spawn Bosses between 32-64 y-level of your world).
 
