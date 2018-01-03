@@ -62,3 +62,10 @@ Permissions to get various messages.
 Perm: boss.notify.update
 Info: Receive update notifications in-game when you join.
 ````
+
+## Other
+
+````yml
+Perm: boss.airspawn
+Info: Allow spawning Bosses at a distant location from right clicking air while holding a Boss monster egg.
+````
