@@ -5,8 +5,9 @@ Make sure you have enabled the following:
 * Timed_Spawning.Enabled is on true in settings.yml. Also check all keys in that section, whether they do not prevent the spawning to happen.
 * Timed_Spawning.Delay is reasonable. You must wait in an arena for that given time to see at least *one* Boss to appear.
 * Limits.Global and Limits.Individual not exceeding the amount of already spawned bosses per chunk/world.
-* If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Worlds menu whether the chances are not too low and whether your world is included.
+
+If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
 
 ## My Bosses are not spawning in regions!
 * Check all points in the question above.
