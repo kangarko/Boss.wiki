@@ -7,13 +7,13 @@
 
 **Basics**
 * [Installation](Installation)
+* [Compatibility](Compatibility)
 * [Configuration](Configuration)
 * [Commands](Commands)
 * [Permissions](Permissions)
 
 **Troubleshooting**
-* [Compatibility](Compatibility)
-* [Common Issues](Common-Issues)
+* **[Common Issues](Common-Issues)**
 * [Getting Help](Getting-Help-the-Right-Way)
 * [Use Right Encoding](Use-Right-Encoding)
 
