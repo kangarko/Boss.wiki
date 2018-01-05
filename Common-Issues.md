@@ -1,5 +1,15 @@
 This page covers common issues and gives you tips on maintaining stability over Boss and other Bukkit plugins in general.
 
+## Boss is lagging my server!
+The majority of the work is done in Timed Spawning. If you have this option enabled, and see Boss in your timings (make sure you actually feel the lag since Timings can be misleading in some cases), consider the following:
+* Best way is to lower your Timed_Spawning.Performance.Chunk_Radius to 1. This is enough and you will still see Bosses spawning around you.
+* Another big difference is by increasing Timed_Spawning.Delay to at least "1 minute". If you want more Bosses, rather increase their spawn chances in their menu.
+* Disable Limits.Individual.Enabled (this turns off individual limits) and Timed_Spawning.Performance.Spawn_Underground (this makes your Bosses only spawn in the top block at the random location we generate, i.e. on the roofs. Performance gain is low but multiplies on big servers, 80+ players).
+* Enable Timed_Spawning.Performance.Async_Conditions. This causes no difference in the game except for that much of the work will be done off of the main thread.
+
+**NOTICE IF YOU HAVE TOP / TOPLITE / MASSIVECORE**
+While Boss is greatly optimized plugin, we must spawn Bosses on the main server thread for safety. There is no other way and since we apply lots of properties to Bosses such as attributes, those plugins may display Boss in their statistics. _This can safely be ignored._
+
 ## My Bosses are not spawning naturally!
 Make sure you have enabled the following:
 * Timed_Spawning.Enabled is on true in settings.yml. Also check all keys in that section, whether they do not prevent the spawning to happen.
