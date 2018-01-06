@@ -10,40 +10,40 @@ Here you can view all the permission this plugin supports. We recommend using Pe
 Permissions for the /boss commands.
  
 ````yml
-Perm: boss.commands.butcher
+Perm: boss.command.butcher
 Info: Remove spawned Bosses in your world with the "/boss butcher" command. This won't remove your Boss from configuration files.
 
-Perm: boss.commands.find
+Perm: boss.command.find
 Info: Find spawned bosses with the "/boss find" command.
 
-Perm: boss.commands.get
+Perm: boss.command.get
 Info: Get Boss Spawner Egg the "/boss get" command.
 
-Perm: boss.commands.list
+Perm: boss.command.list
 Info: List commands with the "/boss list" command.
 
-Perm: boss.commands.menu
+Perm: boss.command.menu
 Info: Open the main Boss menu with the "/boss menu" command.
 
-Perm: boss.commands.new
+Perm: boss.command.new
 Info: Create new Bosses with the "/boss new" command.
 
-Perm: boss.commands.region
+Perm: boss.command.region
 Info: Create or manage Regions with the "/boss region" command.
 
-Perm: boss.commands.reload
+Perm: boss.command.reload
 Info: Reload the plugin (not recommended) with the "/boss reload" command.
 
-Perm: boss.commands.remove
+Perm: boss.command.remove
 Info: Remove Bosses with the "/boss remove" command. This won't remove spawned bosses on your worlds.
 
-Perm: boss.commands.tools
+Perm: boss.command.tools
 Info: Open the Tools menu with the "/boss tools" command.
 
-Perm: boss.commands.conversation
+Perm: boss.command.conversation
 Info: Reply to conversation with the server, for example in the menu when you need to type answer to the chat but other plugin is blocking this, use the "/boss conversation" command.
 
-Perm: boss.commands.biome
+Perm: boss.command.biome
 Info: Get biome at your location with "/boss biome" command.
 ````
 
