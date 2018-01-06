@@ -25,6 +25,9 @@ If this does not help, set Debug to [spawning] and check your console for debug 
 * Check Chunk_Radius (how close a player must be to a region) and Delay (how often at least *one* Boss spawns).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Regions menu whether is is correctly set-up. The chances in Worlds also apply for regional spawning.
 
+## Can you make animals aggressive / add better AI?
+Manipulation with pathfinders (navigation and behavior of entities) is extremely difficult because Bukkit does not have any methods for that, and we need to access deep inside of the Minecraft server. This is very unstable and breaks on each Minecraft release. We are not taking responsibility for broken worlds, players getting kicked and unable to re-join or server crashes and therefore decided to direct our time and effort on other features.
+
 ***
 
 # Common Tips
