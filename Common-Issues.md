@@ -28,6 +28,8 @@ If this does not help, set Debug to [spawning] and check your console for debug 
 ## Can you make animals aggressive / add better AI?
 Manipulation with pathfinders (navigation and behavior of entities) is extremely difficult because Bukkit does not have any methods for that, and we need to access deep inside of the Minecraft server. This is very unstable and breaks on each Minecraft release. We are not taking responsibility for broken worlds, players getting kicked and unable to re-join or server crashes and therefore decided to direct our time and effort on other features.
 
+There is an option to make passive-aggressive mobs such as Spider automatically attack nearby players when spawned, also during the day.
+
 ***
 
 # Common Tips
