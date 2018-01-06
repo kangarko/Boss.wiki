@@ -2,6 +2,7 @@
 
 **About**
 * **[What is Boss](What-is-Boss)**
+* **[Frequent Questions](Common-Issues)**
 * **[Skills](Skills)**
 * **[Natural Spawning](Natural-Spawning)**
 
@@ -13,7 +14,6 @@
 * [Permissions](Permissions)
 
 **Troubleshooting**
-* **[Common Issues](Common-Issues)**
 * [Getting Help](Getting-Help-the-Right-Way)
 * [Use Right Encoding](Use-Right-Encoding)
 
