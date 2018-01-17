@@ -23,9 +23,17 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 * **Command**: /boss new <name> <type>
 * **Usage**: Specify how the Boss should be named, and what kind of [Bukkit entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) it should be, for example zombie or skeleton.
 
+### Find spawned Bosses
+* **Command**: /boss find <boss/*> [world]
+* **Usage**: Locate (and teleport to) spawned Bosses on your server.
+
 ### Obtaining a Boss Spawn Egg
-* **Command**: /boss get <name>
+* **Command**: /boss egg <name>
 * **Usage**: Type the name of the Boss for which you'd like to receive a Spawner Egg.
+
+### Spawn a Boss manually (works with command block)
+* **Command**: /boss spawn <world x y z> <boss, anotherBoss, .. OR random>
+* **Usage**: Summon Bosses on your world at given coordinates. After coordinates, specify either one boss, multiple bosses separated by " " or random for a random boss.
 
 ### Kill existing Bosses
 * **Command**: /boss butcher <radius/world/*> [boss]
@@ -43,6 +51,14 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 ### Tools
 * **Command**: /boss tools
 * **Description**: Opens a Tools menu where you find useful items you can use in-game for the Boss plugin.
+
+### Biome
+* **Command**: /boss biome
+* **Description**: Utility tool to find out the biome you are in.
+
+### Conversation
+* **Command**: /boss conversation <message ...>
+* **Description**: If for whatever reason you cannot reply to a server's conversation (when specifying a Boss' health, for example), use this command to reply.
 
 ### List commands
 * **Command**: /boss list or /boss ?
