@@ -16,8 +16,8 @@ Info: Remove spawned Bosses in your world with the "/boss butcher" command. This
 Perm: boss.command.find
 Info: Find spawned bosses with the "/boss find" command.
 
-Perm: boss.command.get
-Info: Get Boss Spawner Egg the "/boss get" command.
+Perm: boss.command.egg
+Info: Get Boss Spawner Egg the "/boss egg" command.
 
 Perm: boss.command.list
 Info: List commands with the "/boss list" command.
