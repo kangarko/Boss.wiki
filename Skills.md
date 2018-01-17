@@ -20,6 +20,13 @@ Skills are special abilities rapidly increasing the attractiveness of your serve
 			> Make the player blind and rotate him randomly.
 			> Editable potion effect.
 
+### Disarm
+			> Throw away the item the player is holding in hand!
+
+### Enderman
+			> Boss will teleport itself to a random player.
+			> Configurable radius to search for players.
+
 ### Fire
 			> Set the player on fire!
 			> Customizable ignite period.
@@ -37,6 +44,11 @@ Skills are special abilities rapidly increasing the attractiveness of your serve
 ### Lightning
 			> Struck the player with a lightning bolt from the skies!
 
+### Minions
+			> Boss will spawn reinforcements to help him chase the player!
+
+### Steal Life
+			> Boss will take a portion of player's health to his own!
 
 ### Teleport
 			> Pull distant players closer to the Boss!
