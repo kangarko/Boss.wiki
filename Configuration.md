@@ -79,19 +79,34 @@ Timed_Spawning:
   #
   Lightning: true
   #
-  # How many chunks around the player to scan? 
-  # Set to lowest possible number as this will affect your performance
-  # 1 = 9 chunks, 2 = 25 chunks, 3 = 49 chunks (a lot!)
+  # How often should the timer try to spawn Bosses? Minimum is 1 second. 
   #
-  Chunk_Radius: 2
-  #
-  # Respect spawn conditions for Bosses? You'll find them in Boss' Spawning menu.
-  #
-  Check_Conditions: true
-  #
-  # How often should the timer try to spawn Bosses?
+  # Very low values such as 5 seconds *WILL* affect performance!
   #
   Delay: 90 seconds
+  #
+  # Settings that, when disabled or on low values, improve performance.
+  #
+  Performance:
+    #
+    # Respect spawn conditions for Bosses? You'll find them in Boss' Spawning menu.
+    #
+    Check_Conditions: true
+    #
+    # How many chunks around the player to scan? 
+    # Set to lowest possible number as this will affect your performance
+    # 1 = 9 chunks, 2 = 25 chunks, 3 = 49 chunks (a lot!)
+    #  
+    Chunk_Radius: 2
+    #
+    # Spawn Bosses in caves, buildings with roofs etc.?
+    #
+    Spawn_Underground: true
+    #
+    # Enable for more performance gain. Breaks Debug messages "spawning".
+    #
+    Async_Conditions: false
+  
   #
   # In which worlds should the timer function? Set to Worlds: ["*"] to all worlds.
   #
@@ -118,6 +133,13 @@ Converting:
   # Strike a lightning when the boss is spawned naturally?
   #
   Lightning: true
+  #
+  # Specify in what scenarious we should not convert the monster to Boss at all.
+  # 
+  # Use the causes from the list below:
+  # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html
+  #
+  Ignore_From: [SPAWNER]
 
 # -------------------------------------------------------------------------------------------
 # How many Bosses can spawn in one place? Applies for Converting and Timed_Spawning.
@@ -203,5 +225,5 @@ Debug: []
 Serialization: ""
 
 # Internal configuration number, do not touch :)
-Version: 2
+Version: 3
 ```
