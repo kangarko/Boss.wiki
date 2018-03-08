@@ -1,5 +1,7 @@
 This page covers common issues and gives you tips on maintaining stability over Boss and other Bukkit plugins in general.
 
+# Issues (for questions, see below)
+
 ## Boss is lagging my server!
 Boss has been optimized and it is tested regularly for performance. Most of the "lag" that is shown on Timings is from Timed Spawning. If you have this option enabled, and you actually feel the lag, since Timings can be too sensitive in some cases, consider the following:
 * Best way is to lower your Timed_Spawning.Performance.Chunk_Radius to 1. This is enough and you will still see Bosses spawning around you.
@@ -29,6 +31,14 @@ If this does not help, set Debug to [spawning] and check your console for debug 
 Manipulation with pathfinders (navigation and behavior of entities) is extremely difficult because Bukkit does not have any methods for that, and we need to access deep inside of the Minecraft server. This is very unstable and breaks on each Minecraft release. We are not taking responsibility for broken worlds, players getting kicked and unable to re-join or server crashes and therefore decided to direct our time and effort on other features.
 
 There is an option to make passive-aggressive mobs such as Spider automatically attack nearby players when spawned, also during the day.
+
+# Questions
+
+## How can I send custom messages or commands when a Boss dies/spawns?
+You can run custom commands when the Boss dies or spawns by editing his yml file manually. You can use {killer} variable for the killer (if none, it will be ""), and {boss} for the boss name. Use "tell <message>" to send a message to the killer, and "say <message>" to broadcast message to everyone.
+![a](https://i.imgur.com/i1YUu5B.png)
+
+The same applies Spawning.Commands section in that file. 
 
 ***
 
