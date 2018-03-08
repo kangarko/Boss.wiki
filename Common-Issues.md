@@ -3,7 +3,7 @@ This page covers common issues and gives you tips on maintaining stability over 
 # Issues (for questions, see below)
 
 ## Boss is lagging my server!
-Boss has been optimized and it is tested regularly for performance. Most of the "lag" that is shown on Timings is from Timed Spawning. If you have this option enabled, and you _actually_ feel the lag (remember timings sometimes pop up numbers that don't reflect in-game), since Timings can be too sensitive in some cases, consider the following:
+Boss has been optimized and it is tested regularly for performance. Most of the "lag" that is shown on Timings is from Timed Spawning. If you have this option enabled, and you _actually_ feel the lag (remember timings sometimes pop up numbers that don't reflect in-game), consider the following:
 * Best way is to lower your Timed_Spawning.Performance.Chunk_Radius to 1. This is enough and you will still see Bosses spawning around you.
 * Another big difference is by increasing Timed_Spawning.Delay to at least "1 minute". If you want more Bosses, rather increase their spawn chances in their menu.
 * Disable Limits.Individual.Enabled (this turns off individual limits) and Timed_Spawning.Performance.Spawn_Underground (this makes your Bosses only spawn in the top block at the random location we generate, i.e. on the roofs. Performance gain is low but multiplies on big servers, 80+ players).
