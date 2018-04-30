@@ -17,6 +17,7 @@ Make sure you have enabled the following:
 * Timed_Spawning.Enabled is on true in settings.yml. Also check all keys in that section, whether they do not prevent the spawning to happen.
 * Timed_Spawning.Delay is reasonable. You must wait in an arena for that given time to see at least *one* Boss to appear.
 * Limits.Global and Limits.Individual not exceeding the amount of already spawned bosses per chunk/world.
+* Converting.Ignore_From does not contain the spawn reason you are testing against (example: it ignores mobs spawned from spawner by default, so if you are testing it from there it won't work).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Worlds menu whether the chances are not too low and whether your world is included.
 
 If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
