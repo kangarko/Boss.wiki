@@ -19,6 +19,7 @@ Make sure you have enabled the following:
 * Limits.Global and Limits.Individual not exceeding the amount of already spawned bosses per chunk/world.
 * Converting.Ignore_From does not contain the spawn reason you are testing against (example: it ignores mobs spawned from spawner by default, so if you are testing it from there it won't work).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Worlds menu whether the chances are not too low and whether your world is included.
+* Also note that the spawning conditions such as lightning or region will apply for reinforcements, meaning if you spawn a boss from egg and you kill him, but the Boss should naturally only spawn in a certain region, no reinforcements will appear.
 
 If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
 
