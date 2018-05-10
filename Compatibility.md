@@ -22,9 +22,9 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 |:-:|---|
 | 1.12.x | Native. |
 | 1.11.x | Native. |
-| 1.10.x | Native. Some specific settings are missing. |
-| 1.9.x | Native. Region keeping won't work due to missing API. Many specific settings are missing. |
-| 1.8.x | Native. ^ and Attributes are missing. |
+| 1.10.x | Native. Few specific settings won't work. |
+| 1.9.x | Native. Region keeping and some specific settings won't work. |
+| 1.8.x | Native. Region keeping, many specific settings and attributes won't work. |
 | 1.7.10 | Planned. |
 | 1.6.4 | Not supported. |
 | 1.5.2 | Not supported. |
