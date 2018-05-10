@@ -5,6 +5,7 @@
 * **[Frequent Questions](Common-Issues)**
 * **[Skills](Skills)**
 * **[Natural Spawning](Natural-Spawning)**
+* **[Spawning Limits](Spawning-Limits)**
 
 **Basics**
 * [Installation](Installation)
