@@ -25,7 +25,7 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 | 1.10.x | Native. Few specific settings won't work. |
 | 1.9.x | Native. Region keeping and some specific settings won't work. |
 | 1.8.x | Native. Region keeping, many specific settings and attributes won't work. |
-| 1.7.10 | Planned. |
+| 1.7.10 | Dropped. We tried hard to backport the plugin to this version but due to huge amount of missing libraries it is not possible without stability treat and loosing the best functions that Boss has. As such, we decided to focus on rather improving Boss for the latest MC versions. |
 | 1.6.4 | Not supported. |
 | 1.5.2 | Not supported. |
 | 1.4.7 | Not supported. |
