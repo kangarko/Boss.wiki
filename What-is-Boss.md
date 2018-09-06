@@ -1,6 +1,9 @@
 ![img](https://i.imgur.com/Cri4Lsa.png)
 Boss is a premium quality Spigot plugin that adds the possibility of creating custom monsters on your server. The custom monsters are called Bosses, and it is up to you how they behave or how they spawn. 
 
+## What are Bosses
+Bosses are simply vanilla Minecraft monsters and animals with enhanced behavior and features. You can create an Ultimate Zombie Warrior, or a special pig for your in-game events! Almost any animal and monster is supported, even mobs like Snowman, Iron Golem and Bats!
+
 ## What Can Be Boss Used for
 You can use Boss for various purposes as you'd like, such as:
 * Enhancing your Survival server's experience
