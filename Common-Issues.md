@@ -42,6 +42,9 @@ You can run custom commands when the Boss dies or spawns by editing his yml file
 
 The same applies Spawning.Commands section in that file. 
 
+## Can I spawn Bosses individually at a certain time?
+Totally! You can take advantage of the /boss spawn command that will spawn a Boss (or a random one) at a certain location, and you can use a third party plugin to schedule this command. We recommend [Mc-Cron](https://www.spigotmc.org/resources/mc-cron-schedule-anything-event-jobs.37632/) as the best plugin for this job.
+
 ## Is it possible to let Bosses spawn if you enter a region?
 Not directly, but Boss has a command to spawn a Boss manually, so you can use another plugin like [CommandRegions](https://www.spigotmc.org/resources/18001/) with WorldGuard, or even a Command Block to run "/boss spawn" command when a player is nearby or enters the region.
 
