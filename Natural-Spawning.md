@@ -30,6 +30,9 @@ We support spawning conditions such as time, lightning level, height (y-coordina
 
 ![img](https://i.imgur.com/SXL6WGC.png)
 
+## Can I spawn Bosses individually at a certain time?
+Totally! You can take advantage of the /boss spawn command that will spawn a Boss (or a random one) at a certain location, and you can use a third party plugin to schedule this command. We recommend [Mc-Cron](https://www.spigotmc.org/resources/mc-cron-schedule-anything-event-jobs.37632/) as the best plugin for this job.
+
 ## Regions
 On top of that, each Boss can be configured to only appear in certain regions. 
 
