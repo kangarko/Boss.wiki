@@ -55,6 +55,14 @@ Perm: boss.use.spawneregg
 Info: Use the Boss spawner egg.
 ````
 
+## Bypass
+Permissions for administrators to bypass limitations.
+ 
+````yml
+Perm: boss.bypass.eggregions
+Info: Allow you to spawn bosses from eggs even outside of allowed regions.
+````
+
 ## Notify
 Permissions to get various messages.
  
