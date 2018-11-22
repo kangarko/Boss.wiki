@@ -56,7 +56,10 @@ Info: Use the Boss spawner egg.
 
 Perm: boss.spawn.{name}
 Info: Use the Boss spawner egg for a specific Boss. 
-Note: Replace {name} with your Boss name, that is lower-case, without spaces translate special characters into non-special ones, see below: Permission for "Skeleton Warrior" is boss.spawn.skeletonwarrior Permission for "Der Günter" is boss.spawn.dergunter
+Note: Replace {name} with your Boss name, that is lower-case,
+without spaces translate special characters into non-special ones,
+see below: Permission for "Skeleton Warrior" is boss.spawn.skeletonwarrior
+Permission for "Der Günter" is boss.spawn.dergunter
 ````
 
 ## Bypass
