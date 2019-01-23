@@ -48,6 +48,9 @@ Totally! You can take advantage of the /boss spawn command that will spawn a Bos
 ## Is it possible to let Bosses spawn if you enter a region?
 Not directly, but Boss has a command to spawn a Boss manually, so you can use another plugin like [CommandRegions](https://www.spigotmc.org/resources/18001/) with WorldGuard, or even a Command Block to run "/boss spawn" command when a player is nearby or enters the region.
 
+## Can I only allow using Boss Eggs within a region?
+If you use [LuckPerms](https://www.spigotmc.org/resources/28140), you can install [ExtraContent](https://github.com/lucko/ExtraContexts) addon and look for "WorldGuard Regions") and simply give "boss.use.spawneregg" permission in that region(s) only.
+
 ***
 
 # Common Tips
