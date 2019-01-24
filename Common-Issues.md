@@ -1,7 +1,5 @@
 This page covers common issues and gives you tips on maintaining stability over Boss and other Bukkit plugins in general.
 
-# Issues
-
 ## Boss is lagging my server!
 Boss has been optimized and it is tested regularly for performance. Most of the "lag" that is shown on Timings is from Timed Spawning. If you have this option enabled, and you _actually_ feel the lag (remember timings sometimes pop up numbers that don't reflect in-game), consider the following:
 * Best way is to lower your Timed_Spawning.Performance.Chunk_Radius to 1. This is enough and you will still see Bosses spawning around you.
