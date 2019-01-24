@@ -1,1 +1,1 @@
-Boss © 2017 - 2019 | All Rights Reserved.
+Boss © 2017 - 2019 | All Rights Reserved. | [Learn to Code Plugins](https://www.spigotcourse.org)
