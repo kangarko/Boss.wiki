@@ -18,4 +18,13 @@ Totally! You can take advantage of the `/boss spawn` command that will spawn a B
 Not directly, but Boss has a command to spawn a Boss manually, so you can use another plugin like [CommandRegions](https://www.spigotmc.org/resources/18001/) with WorldGuard, or even a Command Block to run `/boss spawn` command when a player is nearby or enters the region.
 
 ## Can I only allow using Boss Eggs within a region?
+There are two easy ways to achieve this:
+
+**Using our own region system**
+1. Set `Egg_Spawning.Spawn_If_Event_Cancelled` to `false` in settings.yml. That will disable Boss Eggs when other plugin cancelled it, such as Residence or WorldGuard.
+2. Set `Egg_Spawning.Check_Regions` to `true` in setting.yml. Only allow spawning if the Boss is inside his allowed spawning regions.
+3. Configure the regions in which your Boss may spawn in his menu -> Spawning -> Regions. You can use the region list both as whitelist or blacklist.
+
+**Using WorldGuard with LuckPerms**
 If you use [LuckPerms](https://www.spigotmc.org/resources/28140), you can install [ExtraContent](https://github.com/lucko/ExtraContexts) addon and look for "WorldGuard Regions") and simply give `boss.use.spawneregg` permission in that region(s) only.
+
