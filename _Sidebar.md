@@ -2,7 +2,8 @@
 
 **About**
 * **[What is Boss](What-is-Boss)**
-* **[Frequent Questions](Common-Issues)**
+* **[Common Problems](Common-Issues)**
+* **[Questions and How To's]**
 * **[Skills](Skills)**
 * **[Natural Spawning](Natural-Spawning)**
 * **[Spawning Limits](Spawning-Limits)**
