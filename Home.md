@@ -2,6 +2,8 @@
 
 Hello and welcome to the Boss Wikipedia! This documentation covers everything you need to know to successfully setup and use the Boss plugin to its fullest potential.
 
+**ONE OF THE MOST READ ARTICLES IS [COMMON ISSUES](Common-Issues) AND [QUESTIONS AND HOW TO'S](Frequent-Questions-and-Tips), MAKE SURE TO CHECK THEM OUT.**
+
 # [Compatibility](Compatibility)
 Before you proceed, know what kind of hardware and software is required to run Boss properly.
 
@@ -21,6 +23,9 @@ Using your favorite permission plugin you can customize behavior for trusted pla
 
 # [Common Issues](Common-Issues)
 Most common issues and how to fix them easily. Also contains general information on how to keep plugin maintained and how to avoid issues in the future.
+
+# [Questions and Tips](Frequent-Questions-and-Tips)
+Find useful tips and tutorials for frequently asked questions to make your Boss even better and add new functionality!
 
 # Questions?
 We kindly welcome your inquiries at the Issues section. Make sure you read [Getting Help the Right Way](Getting-Help-the-Right-Way) article first, because sending a well filled bug report will land you response the quickest.
