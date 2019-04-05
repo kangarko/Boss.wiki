@@ -27,6 +27,11 @@ If this does not help, set Debug to [spawning] and check your console for debug 
 * Check Chunk_Radius (how close a player must be to a region) and Delay (how often at least *one* Boss spawns).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Regions menu whether is is correctly set-up. The chances in Worlds also apply for regional spawning.
 
+## Menus don't work properly!
+Oftentimes when you experience disappearing items or broken GUI menus, it is caused by another plugin. 
+
+Plugins such as CMI or OpenInv may cause this, always make sure to test without them before reporting issue on our end.
+
 ***
 
 # Common Tips
