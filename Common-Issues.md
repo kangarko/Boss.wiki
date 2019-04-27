@@ -2,6 +2,7 @@ This page covers common issues and gives you tips on maintaining stability over 
 
 ## Boss is lagging my server!
 Boss has been optimized and it is tested regularly for performance. Most of the "lag" that is shown on Timings is from Timed Spawning. If you have this option enabled, and you _actually_ feel the lag (remember timings sometimes pop up numbers that don't reflect in-game), consider the following:
+
 * Best way is to lower your Timed_Spawning.Performance.Chunk_Radius to 1. This is enough and you will still see Bosses spawning around you.
 * Another big difference is by increasing Timed_Spawning.Delay to at least "1 minute". If you want more Bosses, rather increase their spawn chances in their menu.
 * Disable Limits.Individual.Enabled (this turns off individual limits) and Timed_Spawning.Performance.Spawn_Underground (this makes your Bosses only spawn in the top block at the random location we generate, i.e. on the roofs. Performance gain is low but multiplies on big servers, 80+ players).
@@ -9,6 +10,12 @@ Boss has been optimized and it is tested regularly for performance. Most of the 
 
 **NOTICE IF YOU HAVE TOP / TOPLITE / MASSIVECORE**
 While Boss is greatly optimized plugin, we must spawn Bosses on the main server thread for safety. There is no other way and since we apply lots of properties to Bosses such as attributes, those plugins may display Boss in their statistics. _This can safely be ignored._
+
+## I'm getting "Timed Spawn took XX ms!" messages
+This is to notify you that a Boss spawn took longer than usual. In some cases this is simply caused by your server saving data or another plugin saving data or performing an operation etc., and since we spawn Bosses on the main thread, we need to wait. Here's some tips on what you can do about it:
+
+* Check how many regions you have in your Spawning. The higher the number the more regions we have to check, iterating through each one and comparing location. This mathematical operation accumulates and can cause a slowdown when performed too many times.
+* Set your Debug to 'spawning-lag' and restart. Notice the messages in your console when a Boss is spawned. If you can't fix the cause, contact us and we'll assist you. You can also set the Debug to both '[spawning, spawning-lag]' to print every spawning information possible (a lot) to discover the cause easier. 
 
 ## My Bosses are not spawning naturally!
 Make sure you have enabled the following:
