@@ -1,8 +1,6 @@
 ![img](https://i.imgur.com/8IbSez6.png)
 Boss contains easy-to-understand developer API that allows you to find and track Bosses, add or remove Bosses, or edit custom skills
 
-> A preview of the API from 08.2018 is available [here](https://github.com/kangarko/Boss/files/2239061/BossAPI.zip).
-
 ## All API Classes 
 ![img](https://i.imgur.com/PhBOEin.png)
 
