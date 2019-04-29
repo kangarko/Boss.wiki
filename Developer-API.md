@@ -2,7 +2,9 @@
 Boss contains easy-to-understand developer API that allows you to find and track Bosses, add or remove Bosses, or edit custom skills
 
 ## All API Classes 
-![img](https://i.imgur.com/PhBOEin.png)
+![img](https://i.imgur.com/FE9owGu.png)
+
+Where should you start? Use BossAPI to access main API calls and BossSkillRegistry to add custom skills.
 
 ## Adding New Skills
 Creating new skills is a simple process that takes two steps. Firstly, you need to create the skill itself. Then, you need to register it within the plugin. **They will appear in the Boss' menu automatically.**
