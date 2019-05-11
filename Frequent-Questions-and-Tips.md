@@ -28,3 +28,5 @@ There are two easy ways to achieve this:
 **Using WorldGuard with LuckPerms**
 If you use [LuckPerms](https://www.spigotmc.org/resources/28140), you can install [ExtraContent](https://github.com/lucko/ExtraContexts) addon and look for "WorldGuard Regions") and simply give `boss.use.spawneregg` permission in that region(s) only.
 
+## How to prevent Boss spawn in a certain world?
+Give your players negative `boss.use.spawneregg` permission for that world. For LuckPerms, the permission needs to be set as "false". For PermissionsEx, it needs to start with an - so it's `-boss.use.spawneregg`.
