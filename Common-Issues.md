@@ -12,10 +12,10 @@ Boss has been optimized and it is tested regularly for performance. Most of the 
 While Boss is greatly optimized plugin, we must spawn Bosses on the main server thread for safety. There is no other way and since we apply lots of properties to Bosses such as attributes, those plugins may display Boss in their statistics. _This can safely be ignored._
 
 ## I'm getting "Timed Spawn took XX ms!" messages
-This is to notify you that a Boss spawn took longer than usual. In some cases this is simply caused by your server saving data or another plugin saving data or performing an operation etc., and since we spawn Bosses on the main thread, we need to wait. Here's some tips on what you can do about it:
+This is to notify you that a Boss spawn took longer than usual. In some cases this is simply caused by your server saving data or another plugin saving data or performing an operation etc., and since we spawn Bosses on the main thread, we need to wait. If it happens only here and there, that's normal. However if it starts happening unbearably and you see our plugin popping up on your timings and causing and in-game lag, here's some tips on what you can do about it:
 
 * Check how many regions you have in your Spawning. The higher the number the more regions we have to check, iterating through each one and comparing location. This mathematical operation accumulates and can cause a slowdown when performed too many times.
-* Set your Debug to 'spawning-lag' and restart. Notice the messages in your console when a Boss is spawned. If you can't fix the cause, contact us and we'll assist you. You can also set the Debug to both '[spawning, spawning-lag]' to print every spawning information possible (a lot) to discover the cause easier. 
+* **Set your Debug to 'ts-map' and restart**. Notice the messages in your console when a Boss is spawned. If you can't fix the cause, contact us and we'll assist you. You can also set the Debug to all '[spawning, spawning-lag, ts-lag]' to print every spawning information possible (a lot) to discover the cause easier.
 
 ## My Bosses are not spawning naturally!
 Make sure you have enabled the following:
