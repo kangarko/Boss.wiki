@@ -3,10 +3,10 @@ This page covers common issues and gives you tips on maintaining stability over 
 ## Boss is lagging my server!
 Boss has been optimized and it is tested regularly for performance. Most of the "lag" that is shown on Timings is from Timed Spawning. If you have this option enabled, and you _actually_ feel the lag (remember timings sometimes pop up numbers that don't reflect in-game), consider the following:
 
-* Best way is to lower your Timed_Spawning.Performance.Chunk_Radius to 1. This is enough and you will still see Bosses spawning around you.
+* Best way is to lower your **Timed_Spawning.Performance.Chunk_Radius** to 1. This is enough and you will still see Bosses spawning around you.
 * Another big difference is by increasing Timed_Spawning.Delay to at least "1 minute". If you want more Bosses, rather increase their spawn chances in their menu.
-* Disable Limits.Individual.Enabled (this turns off individual limits) and Timed_Spawning.Performance.Spawn_Underground (this makes your Bosses only spawn in the top block at the random location we generate, i.e. on the roofs. Performance gain is low but multiplies on big servers, 80+ players).
-* Enable Timed_Spawning.Performance.Async_Conditions. This causes no difference in the game except for that much of the work will be done off of the main thread.
+* Disable Limits.Individual.Enabled (this turns off individual limits) and Timed_Spawning.Performance.Spawn_Underground (this makes your Bosses only spawn in the top block at the random location we generate, i.e. on the roofs.
+* **For maximum performance boost, disable Limits.Individual and Limits.Global**. MC 1.14 has some performance issues for checking all living entities when those limits are used, but if you are spawning Bosses only in regions you don't really need this option. Disabling both options will give you maximum performance boost.
 
 **NOTICE IF YOU HAVE TOP / TOPLITE / MASSIVECORE**
 While Boss is greatly optimized plugin, we must spawn Bosses on the main server thread for safety. There is no other way and since we apply lots of properties to Bosses such as attributes, those plugins may display Boss in their statistics. _This can safely be ignored._
