@@ -51,6 +51,9 @@ Info: Get biome at your location with "/boss biome" command.
 Permissions to use the Boss plugin in-game.
  
 ````yml
+Perm: boss.use.spawner
+Info: Open the spawner settings by left clicking a Boss spawner. You can get the spawner in /boss tools menu.
+
 Perm: boss.use.spawneregg
 Info: Use the Boss spawner egg.
 
