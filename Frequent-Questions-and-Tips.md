@@ -6,7 +6,7 @@ Manipulation with pathfinders (navigation and behavior of entities) is extremely
 There is an option to make passive-aggressive mobs such as Spider automatically attack nearby players when spawned, also during the day.
 
 ## How can I send custom messages or commands when a Boss dies/spawns?
-You can run custom commands when the Boss dies or spawns by editing his yml file manually. You can use {killer} variable for the killer (if none, it will be ""), and {boss} for the boss name. Use "tell <message>" to send a message to the killer, and "say <message>" to broadcast message to everyone.
+You can run custom commands when the Boss dies or spawns by editing his yml file manually. You can use {location} variable for Boss' location, {killer} variable for the killer (if none, it will be ""), and {boss} for the boss name. Use "tell <message>" to send a message to the killer, and "say <message>" to broadcast message to everyone.
 ![a](https://i.imgur.com/i1YUu5B.png)
 
 The same applies Spawning.Commands section in that file. 
