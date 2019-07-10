@@ -1,7 +1,11 @@
 This page covers frequently asked questions and provides many tips on making Boss even better. Use CTRL+F to find relevant issues.
 
 ## Can you make animals aggressive / add better AI?
-Manipulation with pathfinders (navigation and behavior of entities) is extremely difficult because Bukkit does not have any methods for that, and we need to access deep inside of the Minecraft server. This is very unstable and breaks on each Minecraft release. We are not taking responsibility for broken worlds, players getting kicked and unable to re-join or server crashes and therefore decided to direct our time and effort on other features.
+Manipulation with pathfinders (navigation and behavior of entities) is extremely difficult because Bukkit does not have any methods for that, and we need to access classes in the NMS package that is undocumented, obfuscated and unsupported by Bukkit/Spigot. Additionally, it is owned by Mojang and there is no guarantee on how it is going to look like on the next update.
+
+We are not willing to take any responsibility for broken worlds, corrupted data, players getting kicked and unable to re-join or server crashes and therefore decided to direct our time and effort on other features.
+
+If you need custom guardians or player bosses, check out the Citizens plugin.
 
 There is an option to make passive-aggressive mobs such as Spider automatically attack nearby players when spawned, also during the day.
 
