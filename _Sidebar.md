@@ -6,6 +6,7 @@
 * **[Questions and How To's](Frequent-Questions-and-Tips)**
 * **[Skills](Skills)**
 * **[Natural Spawning](Natural-Spawning)**
+* **[Drops](Drops)**
 * **[Spawning Limits](Spawning-Limits)**
 
 **Basics**
