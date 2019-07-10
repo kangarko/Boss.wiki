@@ -5,9 +5,9 @@ Manipulation with pathfinders (navigation and behavior of entities) is extremely
 
 We are not willing to take any responsibility for broken worlds, corrupted data, players getting kicked and unable to re-join or server crashes and therefore decided to direct our time and effort on other features.
 
-If you need custom guardians or player bosses, check out the Citizens plugin.
+PS: There is an option to make passive-aggressive mobs such as Spider automatically attack nearby players when spawned, also during the day.
 
-There is an option to make passive-aggressive mobs such as Spider automatically attack nearby players when spawned, also during the day.
+PPS: If you need custom guardians or player bosses, check out the Citizens plugin.
 
 ## How can I send custom messages or commands when a Boss dies/spawns?
 You can run custom commands when the Boss dies or spawns by editing his yml file manually. You can use {location} variable for Boss' location, {killer} variable for the killer (if none, it will be ""), and {boss} for the boss name. Use "tell <message>" to send a message to the killer, and "say <message>" to broadcast message to everyone.
