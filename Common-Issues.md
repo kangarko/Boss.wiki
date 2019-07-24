@@ -17,7 +17,7 @@ This is to notify you that a Boss spawn took longer than usual. In some cases th
 * Check how many regions you have in your Spawning. The higher the number the more regions we have to check, iterating through each one and comparing location. This mathematical operation accumulates and can cause a slowdown when performed too many times.
 * **Set your Debug to 'ts-map' and restart**. Notice the messages in your console when a Boss is spawned. If you can't fix the cause, contact us and we'll assist you. You can also set the Debug to all '[spawning, spawning-lag, ts-map]' to print every spawning information possible (a lot) to discover the cause easier.
 
-## My Bosses are not spawning naturally!
+## Bosses are not spawning naturally!
 Make sure you have enabled the following:
 * Timed_Spawning.Enabled is on true in settings.yml. Also check all keys in that section, whether they do not prevent the spawning to happen.
 * Timed_Spawning.Delay is reasonable. You must wait in an arena for that given time to see at least *one* Boss to appear.
@@ -28,11 +28,14 @@ Make sure you have enabled the following:
 
 If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
 
-## My Bosses are not spawning in regions!
+## Bosses are not spawning in regions!
 * Check all points in the question above.
 * As spawning in regions is essentially timed spawning based on the location condition, check Timed_Spawning section in settings.yml.
 * Check Chunk_Radius (how close a player must be to a region) and Delay (how often at least *one* Boss spawns).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Regions menu whether is is correctly set-up. The chances in Worlds also apply for regional spawning.
+
+## Bosses are not spawning from spawners!
+* The mob spawner has the same conditions for spawning as the vanilla Minecraft. If spawning a hostile mob such as Zombie, it must therefore be a night for the mob to appear.
 
 ## The menu doesn't work properly / Items disappear in the menu!
 Oftentimes when you experience disappearing items or broken GUI menus, it is caused by another plugin. 
