@@ -33,4 +33,4 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 | 1.2.5 | Not supported. |
 
 ## Required plugins
-Boss requires no plugins to run!
+Boss requires no plugins to run! We recommend [CoreArena](https://www.spigotmc.org/resources/42404/), a minigame plugin that support spawning Bosses during arena fights for enhanced server experience!
