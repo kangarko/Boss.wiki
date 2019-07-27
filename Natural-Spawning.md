@@ -2,15 +2,19 @@
 
 Imagine you are digging inside a dark cave, when a suddenly a Boss appears in front of you! Boss support Natural Spawning, so the Bosses you create may (and will!) appear in your worlds, at your will.
 
-## Natural Spawning
+## Converting (Natural Spawning)
 When a monster of the same type is spawned naturally (e.g. Zombie, Skeleton, Wither, ...), there is a chance that it will be transformed into boss (that you configure - see below). This is called Boss Transformation.
 
-But there is a problem... what if your server does not have spawning enabled? What if you wish MORE Bosses?
-
-then ...
+But there is a problem... what if your server does not have spawning enabled? What if you wish MORE Bosses? Then use ...
 
 ## Timed Spawning
 Each time (you specify!) we scan your entire world and in each chunk (area 16*16 blocks) there is a (configurable) chances that an extra Boss will appear.
+
+For Timed Spawning, we spawn Boss in the time interval you set in Timed_Spawning.Delay in settings.yml and there is a percentage chance of spawning a Boss each time the interval hits. This can be anywhere from 5 second to +3 hours depending on your settings.
+
+As for recommended value I suggest a very small number like 1% chance and timed spawning's delay set on 5 hours. If you are constantly running Boss these monsters will increase over time so you don't annoy players in 1-2 weeks. 
+
+You can cap the max amount of Bosses in settings.yml per world and per chunk, see the Limits section of your settings.yml.
 
 #### NB! You must set Per-World spawning for this function, as well as all conditions below must be met for your Boss to appear.
 
