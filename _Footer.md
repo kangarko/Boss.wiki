@@ -1,1 +1,1 @@
-Boss © 2017 - 2019 | All Rights Reserved. | [Learn to Code Plugins](https://www.spigotcourse.org)
+2017 - 2019 © MineAcademy | [Code Own Plugins, Build Unique Servers From The Ground Up](https://mineacademy.org/gf-join)
