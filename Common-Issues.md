@@ -34,6 +34,8 @@ If this does not help, set Debug to [spawning] and check your console for debug 
 * Check Chunk_Radius (how close a player must be to a region) and Delay (how often at least *one* Boss spawns).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Regions menu whether is is correctly set-up. The chances in Worlds also apply for regional spawning.
 
+If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
+
 ## Bosses are not spawning from spawners!
 * The mob spawner has the same conditions for spawning as the vanilla Minecraft. If spawning a hostile mob such as Zombie, it must therefore be a night for the mob to appear.
 
