@@ -26,7 +26,7 @@ Make sure you have enabled the following:
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Worlds menu whether the chances are not too low and whether your world is included.
 * Also note that the spawning conditions such as lightning or region will apply for reinforcements, meaning if you spawn a boss from egg and you kill him, but the Boss should naturally only spawn in a certain region, no reinforcements will appear.
 
-If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
+If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen. If you need help open an Issue here and post the console output there.
 
 ## Bosses are not spawning in regions!
 * Check all points in the question above.
