@@ -15,7 +15,7 @@ While Boss is greatly optimized plugin, we must spawn Bosses on the main server 
 This is to notify you that a Boss spawn took longer than usual. In some cases this is simply caused by your server saving data or another plugin saving data or performing an operation etc., and since we spawn Bosses on the main thread, we need to wait. If it happens only here and there, that's normal. However if it starts happening unbearably and you see our plugin popping up on your timings and causing and in-game lag, here's some tips on what you can do about it:
 
 * Check how many regions you have in your Spawning. The higher the number the more regions we have to check, iterating through each one and comparing location. This mathematical operation accumulates and can cause a slowdown when performed too many times.
-* **Set your Debug to 'ts-map' and restart**. Notice the messages in your console when a Boss is spawned. If you can't fix the cause, contact us and we'll assist you. You can also set the Debug to all '[spawning, spawning-lag, ts-map]' to print every spawning information possible (a lot) to discover the cause easier.
+* **Set your Debug key in settings.yml to 'ts-map' and restart**. Notice the messages in your console when a Boss is spawned. If you can't fix the cause, contact us and we'll assist you. You can also set the Debug to all '[spawning, spawning-lag, ts-map]' to print every spawning information possible (a lot) to discover the cause easier.
 
 ## Bosses are not spawning naturally!
 Make sure you have enabled the following:
@@ -26,7 +26,7 @@ Make sure you have enabled the following:
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Worlds menu whether the chances are not too low and whether your world is included.
 * Also note that the spawning conditions such as lightning or region will apply for reinforcements, meaning if you spawn a boss from egg and you kill him, but the Boss should naturally only spawn in a certain region, no reinforcements will appear.
 
-If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen. If you need help open an Issue here and post the console output there.
+If this does not help, set your Debug key in settings.yml to [spawning] and check your console for debug messages telling you why the spawning did/did not happen. If you need help open an Issue here and post the console output there.
 
 ## Bosses are not spawning in regions!
 * Check all points in the question above.
@@ -34,7 +34,7 @@ If this does not help, set Debug to [spawning] and check your console for debug 
 * Check Chunk_Radius (how close a player must be to a region) and Delay (how often at least *one* Boss spawns).
 * Open your Boss' menu via /boss menu -> Bosses -> Your Boss -> Spawning. There, check Regions menu whether is is correctly set-up. The chances in Worlds also apply for regional spawning.
 
-If this does not help, set Debug to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
+If this does not help, set your Debug key in settings.yml to [spawning] and check your console for debug messages telling you why the spawning did/did not happen.
 
 ## Bosses are not spawning from spawners!
 * The mob spawner has the same conditions for spawning as the vanilla Minecraft. If spawning a hostile mob such as Zombie, it must therefore be a night for the mob to appear.
