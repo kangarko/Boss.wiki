@@ -20,6 +20,10 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 
 | Minecraft Version | Compatibility |
 |:-:|---|
+| 1.16.x | Native. |
+| 1.15.x | Native. |
+| 1.14.x | Native. |
+| 1.13.x | Native. |
 | 1.12.x | Native. |
 | 1.11.x | Native. |
 | 1.10.x | Native. Few specific settings won't work. |
