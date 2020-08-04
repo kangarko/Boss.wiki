@@ -1,7 +1,27 @@
 ![img](https://i.imgur.com/8IbSez6.png)
 Boss contains easy-to-understand developer API that allows you to find and track Bosses, add or remove Bosses, or edit custom skills
 
-> To get the API without purchasing Boss, please refer to https://github.com/kangarko/Boss/releases
+## Importing the API
+
+We host Boss API on guaranteed-availability servers for fair use. Below is an example of importing Boss API into your plugin using Maven. Put the following into your `<dependencies>` section of your pom.xml file.
+
+````xml
+<repository>
+    <id>mineacademy-repo</id>
+    <url>https://bitbucket.org/kangarko/libraries/raw/master</url>
+</repository>
+````
+
+And put the following dependency into your `dependencies` section of the same file. Please see https://github.com/kangarko/Boss/releases/ for the latest version.
+
+````xml
+<dependency>
+    <groupId>org.mineacademy.plugin</groupId>
+    <artifactId>Boss-API</artifactId>
+    <version>3.8.0</version>
+    <version>provided</version>
+</dependency>
+````
 
 ## All API Classes 
 ![img](https://i.imgur.com/FE9owGu.png)
