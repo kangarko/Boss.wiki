@@ -13,7 +13,7 @@
 * [Permissions](Permissions)
 
 **About Bosses**
-* [Customizing[Customizing-Bosses)
+* [Customizing](Customizing-Bosses)
 * [Skills](Skills)
 * [Boss Spawning](Natural-Spawning)
 * [Drops](Drops)
