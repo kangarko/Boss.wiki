@@ -4,10 +4,6 @@
 * **[What is Boss](What-is-Boss)**
 * **[Common Problems](Common-Issues)**
 * **[Questions and How To's](Frequent-Questions-and-Tips)**
-* **[Skills](Skills)**
-* **[Boss Spawning](Natural-Spawning)**
-* **[Drops](Drops)**
-* **[Spawning Limits](Spawning-Limits)**
 
 **Basics**
 * [Installation](Installation)
@@ -15,6 +11,13 @@
 * [Configuration](Configuration)
 * [Commands](Commands)
 * [Permissions](Permissions)
+
+**About Bosses**
+* [Customizing[Customizing-Bosses)
+* [Skills](Skills)
+* [Boss Spawning](Natural-Spawning)
+* [Drops](Drops)
+* [Spawning Limits](Spawning-Limits)
 
 **Troubleshooting**
 * [Getting Help](Getting-Help-the-Right-Way)
