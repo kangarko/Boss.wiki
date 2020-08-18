@@ -34,3 +34,8 @@ If you use [LuckPerms](https://www.spigotmc.org/resources/28140), you can instal
 
 ## How to prevent Boss spawn in a certain world?
 Give your players negative `boss.use.spawneregg` permission for that world. For LuckPerms, the permission needs to be set as "false". For PermissionsEx, it needs to start with an - so it's `-boss.use.spawneregg`.
+
+## How to disable skill messages?
+Set the Message to [] or "".
+
+![a](https://i.imgur.com/rnEiVcR.png)
