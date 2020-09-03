@@ -39,3 +39,6 @@ Give your players negative `boss.use.spawneregg` permission for that world. For 
 Set the Message to [] or "".
 
 ![a](https://i.imgur.com/rnEiVcR.png)
+
+## How to increase maximum Boss health from 2048?
+You can increase this in spigot.yml file in your root server folder. BEWARE: Minecraft was never intended to have extremely high health values and thus they will cause issues and weird behavior. If you set the health over 256.0 and have issues, you will get no support. 
