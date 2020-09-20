@@ -2,6 +2,10 @@
 
 Imagine you are digging inside a dark cave, when a suddenly a Boss appears in front of you! Boss support Natural Spawning, so the Bosses you create may (and will!) appear in your worlds, at your will.
 
+## Custom Spawn Egg
+You can easily customize how your spawn egg will look like in our super-simple menu with 1 click...
+![a](https://i.imgur.com/1xRv9bZ.png)
+
 ## Converting (Natural Spawning)
 When a monster of the same type is spawned naturally (e.g. Zombie, Skeleton, Wither, ...), there is a chance that it will be transformed into boss (that you configure - see below). This is called Boss Transformation.
 
