@@ -39,6 +39,9 @@ If this does not help, set your Debug key in settings.yml to [spawning] and chec
 ## Bosses are not spawning from spawners!
 * The mob spawner has the same conditions for spawning as the vanilla Minecraft. If spawning a hostile mob such as Zombie, it must therefore be a night for the mob to appear.
 
+## Boss name doesn't displayed
+Likely caused by a mob stacking plugin. Unfortunately this makes Boss names incompatible.
+
 ## The menu doesn't work properly / Items disappear in the menu!
 Oftentimes when you experience disappearing items or broken GUI menus, it is caused by another plugin. 
 
