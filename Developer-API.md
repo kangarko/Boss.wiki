@@ -19,7 +19,7 @@ And put the following dependency into your `dependencies` section of the same fi
     <groupId>org.mineacademy.plugin</groupId>
     <artifactId>Boss-API</artifactId>
     <version>3.8.0</version>
-    <version>provided</version>
+    <scope>provided</scope>
 </dependency>
 ````
 
