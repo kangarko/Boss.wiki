@@ -1,5 +1,5 @@
 ![img](https://i.imgur.com/zuDhrH4.png)
-Here is a collection of useful web resources that will make it easier for you to maintain both your server and your copy of this plugin.
+Here is a collection of useful tools and resources that will make it easier for you to maintain both your server and your copy of this plugin.
 
 ## Minecraft
 * [PaperSpigot](http://paper.readthedocs.io). PaperSpigot is a Minecraft server based on Spigot, aiming to provide a high grade of performance and versatility. My personal experience has been extremely satisfying, that is why I am recommending you to check it out.
