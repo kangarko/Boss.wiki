@@ -12,16 +12,21 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 
 > You can view the required permission directly within the error message when you attempt to execute a command you don't have access to.
 
-> ![Permission](https://i.imgur.com/U3hmBkn.png)
+> ![Permission](https://i.imgur.com/1hEj8Uq.png)
 
 
 # Main Commands
 
-![Boss Commands](https://i.imgur.com/peiapvQ.png)
+![Boss Commands](https://i.imgur.com/smp4Djd.png)
+![Boss Commands 2](https://i.imgur.com/2cs4vuR.png)
+
+### Open the main plugin menu
+* **Command**: /boss menu [boss] [player]
+* **Usage**: Open the main GUI, optionally of the given Boss, and even for another plugin.
 
 ### Creating a new Boss
-* **Command**: /boss new <name> <type>
-* **Usage**: Specify how the Boss should be named, and what kind of [Bukkit entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) it should be, for example zombie or skeleton.
+* **Command**: /boss new <entityType>
+* **Usage**: Start creating a new boss from the given [Bukkit entity](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), for example zombie or skeleton.
 
 ### Find spawned Bosses
 * **Command**: /boss find <boss/*> [world]
@@ -31,7 +36,7 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 * **Command**: /boss egg <name>
 * **Usage**: Type the name of the Boss for which you'd like to receive a Spawner Egg.
 
-### Spawn a Boss manually (works with command block)
+### Spawn a Boss manually (also works from console or with command block)
 * **Command**: /boss spawn <world x y z> <boss, anotherBoss, .. OR random>
 * **Usage**: Summon Bosses on your world at given coordinates. After coordinates, specify either one boss, multiple bosses separated by " " or random for a random boss.
 
@@ -64,15 +69,19 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 * **Command**: /boss list or /boss ?
 * **Description**: Browse available commands.
 
+### Permissions commands
+* **Command**: /boss perms
+* **Description**: Browse all plugin permissions.
 
 # Boss Regions
 You can create custom regions *only* in which the Boss will spawn. You can read more about it in the Natural Spawning.
 
-![Regions](https://i.imgur.com/o7VIAan.png)
+![Regions](https://i.imgur.com/T6ja26A.png)
 
 ### Creating a Region
-* **Command**: /boss region add <name>
-* **TIP**: Select the region first by the Region Tool (you can get it in the /boss tools) menu.
+* **Command**: /boss region new
+* **Description**: Create a new region.
+* **TIP**: Select the region first by the Region Tool (get it from /boss tools).
 
 ### Removing a Region
 * **Command**: /boss region remove <name>
@@ -85,6 +94,10 @@ You can create custom regions *only* in which the Boss will spawn. You can read 
 ### Teleport to a Region
 * **Command**: /boss region tp <name>
 * **Description**: Teleport to the center of a Region. There is no warranty that the center of the region does not contain solid blocks, we recommend you use Creative mode so you don't get suffocated in that case.
+
+### Open Region Menu
+* **Command**: /boss region menu <name>
+* **Description**: Opens region settings in a form of GUI for the given region.
 
 ### List Regions
 * **Command**: /boss region list
