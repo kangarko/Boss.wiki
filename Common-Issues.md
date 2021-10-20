@@ -11,6 +11,10 @@ This page covers common issues and gives you tips on maintaining stability over 
 * Try spawning the Boss with its egg, using /boss egg to see if you get an error message with more info.
 * Set the Debug key in settings.yml to [spawning], restart (not reload), and see the console for more information.
 
+Use Spawn Eggs to often discover why Bosses are not spawning, we will give you a smart message so you avoid wasting time:
+![a](https://i.imgur.com/DelmK5F.png)
+
+
 ## Boss name doesn't displayed
 Likely caused by a mob stacking plugin. We support StackMob as an exception. If you have another plugin, try contacting their developer. We are nice and give them a free copy so they can integrate with us.
 
