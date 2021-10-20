@@ -2,228 +2,236 @@
 
 This page covers the configuration of settings.yml. You can also view the default settings by opening Boss.jar file and viewing the setting files from there. **Keep in mind you can't edit them inside your .jar file.**
 
-> Use UTF-8 encoding. Notepad and Wordpad on Windows is broken. Use [Notepad++](https://notepad-plus-plus.org/download/v7.3.3.html) while on Windows, or [Atom](https://atom.io/) for Windows, Mac and other platforms.
+> Use UTF-8 encoding. Notepad and Wordpad on Windows is broken. Use [Notepad++](https://notepad-plus-plus.org/) while on Windows, or [Atom](https://atom.io/) for Windows, Mac and other platforms.
 
 # Folder structure
 
 After the installation, your Boss folder should look like this:
 
-![Boss Folder](https://i.imgur.com/CGXvERe.png)
+![Boss Folder](https://i.imgur.com/ecNaXdp.png)
 
 * **bosses/** - A folder containing individual settings for each Boss.
-* **skills/** - A folder storing settings for each Skill.
+* **localization/** - A folder with the message file you can edit to design the plugin to your needs.
+* **spawning/** - A folder with different spawn rules. Do not edit, this is managed through GUI.
 * **data.db** - Internal database file. This is a machine-generated file, please do not modify.
 * **settings.yml** - The main configuration file.
 
 ## Automatic Update
-Boss updates your configuration automatically and seamlessly. However, due to how Bukkit handles the configuration, comments with # are removed when the file is updated. This is managed by Bukkit and there's nothing we can do about.
+Boss updates your configuration automatically and seamlessly. When you update to a new version, all of your configs will get updated automatically.
 
 # Settings.yml
 This is the main configuration of Boss. Below you will find the default settings file.
 
 ```yml
-# !-------------------------------------------------------------------------------------------------!
-#                       Welcome to the main configuration of BOSS
-# !-------------------------------------------------------------------------------------------------!
+# !-----------------------------------------------------------------------------------------------!
+#                       Welcome to the main configuration of Boss
+# !-----------------------------------------------------------------------------------------------!
+#
+#    This is the main plugin's settings class. You can use SimpleSettings to load values from it,
+#    and update it automatically.
 #
 #    For support and documentation, please visit:
 #    - https://github.com/kangarko/Boss/wiki
 #
-# !-------------------------------------------------------------------------------------------------!
+# !-----------------------------------------------------------------------------------------------!
 #
-#    1) COLOR CODES are supported with the '&' character. See
-#       - http://minecraftwiki.net/wiki/Formatting_codes
-#       [!] When you use them, omit the message with " " or ' '.
+#    1) COLOR CODES are supported with the '&' character.
+#       - For usage, see http://minecraftwiki.net/wiki/Formatting_codes
+#       - When you use them, place quotes around the message like this: "Hello &cworld."
+#       - To use HEX colors, use #123456 syntax: "Hello #123456world."
 #
-#    2) TO HIDE a message, set it to 'none'.
+#    2) TO HIDE any message, set it to 'none'.
 #
 #    3) For UNICODE CHARACTERS (smileys, symbols, ..), save the file in UTF-8 encoding. See
 #       - https://github.com/kangarko/Boss/wiki/Use-Right-Encoding
 #
-#    4) SOUND NAMES had changed as per Minecraft 1.9, compare:
-#       - 1.9 and newer: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
-#       - 1.8 and older: https://goo.gl/ArzbZA
+#    4) JSON is supported.
+#       - For usage, see https://github.com/kangarko/Boss/wiki/JSON
 #
-#    PS: The information above applies for all files within the Boss folder.
+#    5) WHITELISTS can be turned into blacklists, by putting "@blacklist" on the first line.
+#       - Doing such, filters will only apply for messages in those lists.
 #
-# !-------------------------------------------------------------------------------------------------!
+#    PS: Everything above applies for all files in Boss/ folder.
+#
+# !-----------------------------------------------------------------------------------------------!
 
-# -------------------------------------------------------------------------------------------
-# Settings for spawning Bosses using the Boss eggs. Get them via "/boss egg" 
-# -------------------------------------------------------------------------------------------
-Egg_Spawning: 
-
-  #
-  # How farthest away from the player to spawn when they right click a Boss egg?
-  #
-  Max_Distance: 60
+# -------------------------------------------------------------------------------------------------
+# Settings for Boss spawning.
+#
+# [TIP] Set the Debug key below to ["spawning"] to learn why your Bosses are / are not spawning.
+# -------------------------------------------------------------------------------------------------
+Spawning:
   
-  #
   # Spawn on right clicking the air?
   # Bosses will be spawned at the Max_Distance's blocks away from the player in the air!
-  #
   Air_Spawn: true
-
-# -------------------------------------------------------------------------------------------
-# Spawn extra Bosses around players when they least expect them!
-#
-# This works even when you have natural monster spawning disabled on your server.
-# -------------------------------------------------------------------------------------------
-Timed_Spawning: 
-  #
-  # Turn this feature on?
-  #
-  Enabled: true
-  #
-  # Strike a lightning when the boss is spawned?
-  #
-  Lightning: true
-  #
-  # How often should the timer try to spawn Bosses? Minimum is 1 second. 
-  #
-  # Very low values such as 5 seconds *WILL* affect performance!
-  #
-  Delay: 90 seconds
-  #
-  # Settings that, when disabled or on low values, improve performance.
-  #
-  Performance:
-    #
-    # Respect spawn conditions for Bosses? You'll find them in Boss' Spawning menu.
-    #
-    Check_Conditions: true
-    #
-    # How many chunks around the player to scan? 
-    # Set to lowest possible number as this will affect your performance
-    # 1 = 9 chunks, 2 = 25 chunks, 3 = 49 chunks (a lot!)
-    #  
-    Chunk_Radius: 2
-    #
-    # Spawn Bosses in caves, buildings with roofs etc.?
-    #
-    Spawn_Underground: true
-    #
-    # Enable for more performance gain. Breaks Debug messages "spawning".
-    #
-    Async_Conditions: false
   
-  #
-  # In which worlds should the timer function? Set to Worlds: ["*"] to all worlds.
-  #
-  Worlds:
-    - world
-    - world_nether
-    - world_the_end
-  #
-  # Which Bosses should be spawned? Set to Bosses: ["*"] for all Bosses.
-  #
-  Bosses: 
-    - "*"
+  # How farthest away from the player to spawn when they right click a Boss egg?
+  # Higher than 50 blocks distances can lag the server since it must load lots of chunks!
+  Air_Spawn_Max_Distance: 30
+  
+  # What events should activate the Replace Vanilla spawn rule? See
+  # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html
+  Replace_Vanilla_From:
+  - 'NATURAL'
+  - 'SPAWNER'
+  - 'EGG'
+  - 'SPAWNER_EGG'
+  - 'LIGHTNING'
+  - 'VILLAGE_DEFENSE'
+  - 'VILLAGE_INVASION'
+  - 'BREEDING'
+  - 'REINFORCEMENTS'
+  - 'NETHER_PORTAL'
+  - 'INFECTION'
+  - 'TRAP'
+  - 'DROWNED'
+  - 'RAID'
+  - 'PATROL'
+  - 'PIGLIN_ZOMBIFIED'
+
+  # Should we prevent vanilla mob from appearing if the Replace Vanilla spawn rule fails? A rule
+  # can typically fail due to limits or conditions, so you can prevent more mobs from spawning.
+  Cancel_Vanilla_If_Replace_Fails: false
+
+# -------------------------------------------------------------------------------------------------
+# Tweak Boss fights.
+# -------------------------------------------------------------------------------------------------
+Fighting:
+  
+  # When you hit Boss who's already attacking someone else, enter the chance that it'll chase you.
+  Retarget_Chance: 0%
+  
+  # When player attacks Boss or Boss attacks player, select abilities for player we disable.
+  Disable_Cheats:
+  - 'FLIGHT'
+  - 'GOD_MODE'
+  - 'INVISIBILITY'
+  
+  # Configure the action bar showing when you attack a Boss.
+  Health_Bar:
+  
+    # Show the action bar with fight information when you damage a Boss?
+    Enabled: true
+    
+    # Customize the format, using the following variables:
+    # {damage}, {world}, {x}, {y}, {z}, {player}
+    Format: '&4{damage} dmg &8| &7{boss_alias}'
+    
+    # Customize the prefix and suffix
+    Prefix: '&8['
+    Suffix: '&8]'
+    
+    # Edit colors on the action bar for different Boss properties.
+    Color:
+
+      # The remaining Boss health.
+      Remaining: DARK_RED
+
+      # Total Boss health he had at spawn.
+      Total: GRAY
+      
+      # Color to indicate your hit has killed the Boss.
+      Dead: BLACK
 
 # -------------------------------------------------------------------------------------------
-# When a monster spawns naturally in the night, Boss can convert it to a monster!
+# Settings related to a Boss tragic death.
 # -------------------------------------------------------------------------------------------
-Converting: 
-  #
-  # Should monsters naturally spawned be converted into Bosses?
-  # THIS ONLY HAPPENS WHEN THE CONDITIONS YOU SPECIFY IN BOSS' SPAWNING MENU ARE MET.
-  #
-  Enabled: true
-  #
-  # Strike a lightning when the boss is spawned naturally?
-  #
-  Lightning: true
-  #
-  # Specify in what scenarious we should not convert the monster to Boss at all.
-  # 
-  # Use the causes from the list below:
-  # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html
-  #
-  Ignore_From: [SPAWNER]
+Death:
+  
+  # If true, we run commands for players who dealt the most damage to boss as the server
+  # console. False means we run the command from the console to the player.
+  Run_PvP_Commands_As_Console: true
 
 # -------------------------------------------------------------------------------------------
-# How many Bosses can spawn in one place? Applies for Converting and Timed_Spawning.
+# Completely prevent any and all vanilla mobs to spawn. Useful for minigame worlds
+# or servers where you only want Bosses to appaer.
 #
-# You can still spawn as many as you please with the Boss Egg ("/boss egg").
-# Remember, a chunk is approximately the area around player, it is 16*256*16 blocks.
+# *WARNING* This completely prevents any mobs from spawning naturally,
+#           including mobs from mob spawners etc. It's basically like a mob blocker plugin.
 # -------------------------------------------------------------------------------------------
-Limits: 
+Prevent_Vanilla_Mobs:
+  
+  # Enable this feature?
+  Enabled: false
+  
+  # Spawn reasons to prevent spawning, see 
+  # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html
+  Prevent_From:
+  - 'NATURAL'
+  - 'CHUNK_GEN'
+  - 'SPAWNER'
+  - 'VILLAGE_DEFENSE'
+  - 'VILLAGE_INVASION'
+  - 'REINFORCEMENTS'
+  - 'INFECTION'
+  - 'CURED'
+  - 'DROWNED'
+  
+  # Prevent the following mobs from spawning (applies to Prevent_From causes above)
   #
-  # Applied for all bosses, e.g.: you can limit absolute all Bosses to 10 per chunk maximum.
-  #
-  Global: 
-    #
-    # The maximum amount of Bosses in a chunk.
-    #
-    Chunk: 8
-    #
-    # The maximum amount of Bosses per world.
-    #
-    World: 3000
-  #
-  # Applied for Bosses of same name.
-  #
-  Individual: 
-    #
-    # Scan for Bosses of the same kind? Requires some math, affects perfomance on big worlds.
-    #
-    Enabled: false
-    #
-    # The maximum amount of one kind of Boss in a chunk.
-    #
-    Chunk: 3
-    #
-    # The maximum amount of one kind of Boss per world.
-    #
-    World: 1000
-     
+  # Set to ["*"] to prevent all entities, or specific their names, see 
+  # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+  Entities:
+  - '*'
+  
+  # List of worlds where to apply this limitation. Leave on * to apply on all worlds.
+  Worlds:
+  - '*'
 
-# -------------------------------------------------------------------------------------------
-# Options related to Boss' skills.
-# -------------------------------------------------------------------------------------------
-Skills:
-  #
-  # If the Boss has multiple skills, should we only
-  # run the first that can be run and then stop going further for more.
-  #
-  Allow_Multiple_At_Once: false
+# -------------------------------------------------------------------------------------------------
+# Enable this before you want to create regions with "/b region". Then disable this for maximum
+# performance. Leaving this on will make plugin check every online player's click and compare
+# it to determine if he clicked with our tool, which has a performance penaulty.
+# Your regions will continue to function with this option disabled.
+#
+# RESTART THE SERVER WHEN TOGGLING THIS.
+# -------------------------------------------------------------------------------------------------
+Register_Tools: false
 
-# -------------------------------------------------------------------------------------------
-# Options related to when you fight the Boss.
-# -------------------------------------------------------------------------------------------
-Fight: 
-  #
-  # Display the health of the Boss in action bar?
-  #
-  Health_Bar: true
+# -------------------------------------------------------------------------------------------------
+# The formats used in the {timestamp} and {location} variables.
+# To get help with your timestamp, do a Google search for "Java timestamp format".
+# -------------------------------------------------------------------------------------------------
+Timestamp_Format: dd.MM.yyyy HH:mm:ss
+Location_Format: '{world} [{x}, {y}, {z}]'
 
-# -------------------------------------------------------------------------------------------
-# Aliases are alternative command names which trigger the same command as the main command.
-# Separate them with a comma, e.g: aliases: [boss, b]
-# * THE FIRST ALIAS IS THE MAIN LABEL, THAT MEANS AT LEAST ONE ALIAS MUST BE SPECIFIED. *
-# -------------------------------------------------------------------------------------------
-Command_Aliases: [boss, b]
+# -------------------------------------------------------------------------------------------------
+# What commands should trigger the main plugin command group?
+#
+# * THE FIRST ALIAS IS THE MAIN LABEL, PLEASE DO NOT REMOVE IT. *
+# -------------------------------------------------------------------------------------------------
+Command_Aliases:
+- 'boss'
+- 'b'
 
-# -------------------------------------------------------------------------------------------
-# Should Boss check for new versions on startup and notify you in-game?
-# -------------------------------------------------------------------------------------------
-Notify_Updates: true
+# -------------------------------------------------------------------------------------------------
+# What language should we use for messages? If it exists, the language file will be copied 
+# to your messages/ folder where you can edit it.
+# -------------------------------------------------------------------------------------------------
+Locale: en
 
-# -------------------------------------------------------------------------------------------
-# You can change the prefix in front of chat or console messages here:
-# -------------------------------------------------------------------------------------------
-Prefix: "&8&lBOSS &8//&7"
+# -------------------------------------------------------------------------------------------------
+# The prefix used in front of most chat or console messages. You can manually use it with
+# {plugin_prefix} variable anywhere.
+# -------------------------------------------------------------------------------------------------
+Prefix: '&4Boss &8// &7'
 
-# -------------------------------------------------------------------------------------------
-# Debugging allows you to understand the plugin. It will print more messages to the console.
-# Specify sections to debug, or [*] to print all out.
-# Available: ["spawning"]
-# -------------------------------------------------------------------------------------------
+# -------------------------------------------------------------------------------------------------
+# Time of some plugin's operations is measured. You can also use the LagCatcher class to invoke
+# this feature. We log a console message if an operation takes over the time below (milliseconds). 
+# Set to -1 to disable.
+# -------------------------------------------------------------------------------------------------
+Log_Lag_Over_Milis: 100
+
+# -------------------------------------------------------------------------------------------------
+# List of section names that will print informative messages about their features.
+# The Debugger class utilizes this key and will only print messages for sections enabled below.
+# -------------------------------------------------------------------------------------------------
 Debug: []
 
-# Internal serialization, do not touch
-Serialization: ""
-
-# Internal configuration number, do not touch :)
-Version: 3
+# -------------------------------------------------------------------------------------------------
+# Do not change this value, otherwise it will corrupt your plugin installation!
+# -------------------------------------------------------------------------------------------------
+Version: 10
 ```
