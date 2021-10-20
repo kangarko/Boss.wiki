@@ -1,7 +1,7 @@
 ![img](https://i.imgur.com/cfbDN1Q.png)
 
----
-#### Avoid using '/reload' or plugin managers like PlugMan. Those may cause issues and data loss. Always shut your server down when installing or updating plugins. 
+
+#### PSA: Do not use '/reload' or plugin managers like PlugMan. They cause issues and data loss. Always shut your server down when installing or updating plugins. 
 ---
 
 The installation process is extremely intuitive and simple. 
@@ -13,7 +13,7 @@ The installation process is extremely intuitive and simple.
 
 
 ## First Launch
-![Launch Image](https://i.imgur.com/CD5asHt.png)
+![Launch Image](https://i.imgur.com/1XNyMfc.png)
 
 The image above illustrates the first launch. You are notified when a new files are made to the plugins/Boss/ folder.
 
