@@ -29,8 +29,8 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 | 1.11.x | Native. |
 | 1.10.x | Native. A few specific settings won't work here and below. |
 | 1.9.x | Native. |
-| 1.8.x | Native. Some specific settings and attributes won't work. |
-| 1.7.10 | Native. Some specific settings and attributes won't work. |
+| 1.8.x | Native. |
+| 1.7.10 | Native. |
 
 ## Required plugins
-Boss requires no plugins to run! We recommend [CoreArena](https://github.com/kangarko/corearena), a minigame plugin that support spawning Bosses during arena fights for enhanced server experience!
+Boss requires no plugins to run! We recommend [CoreArena](https://www.mc-market.org/resources/21643/), a minigame plugin that support spawning Bosses during arena fights for enhanced server experience!
