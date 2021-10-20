@@ -1,5 +1,5 @@
 ![img](https://i.imgur.com/Cri4Lsa.png)
-Boss is a premium quality Spigot plugin that adds the possibility of creating custom monsters on your server. The custom monsters are called Bosses, and it is up to you how they behave or how they spawn. 
+Boss is a premium quality Spigot plugin that adds the possibility of creating custom monsters, animals and NPCs on your server. The custom monsters are called Bosses, and it is up to you how they behave or how they spawn. 
 
 ## What are Bosses
 Bosses are simply vanilla Minecraft monsters and animals with enhanced behavior and features. You can create an Ultimate Zombie Warrior, or a special pig for your in-game events! Almost any animal and monster is supported, even mobs like Snowman, Iron Golem and Bats!
@@ -8,7 +8,7 @@ Bosses are simply vanilla Minecraft monsters and animals with enhanced behavior 
 You can use Boss for various purposes as you'd like, such as:
 * Enhancing your Survival server's experience
 * Natural spawning of Bosses in your hardcore world
-* Bosses in your Monster Arenas (or directly in a supported plugin [CoreArena](https://www.spigotmc.org/resources/42404/))
+* Bosses in your Monster Arenas (or directly in a supported plugin [CoreArena](https://www.mc-market.org/resources/21619/))
 * To challenge players out as they walk through the forest or in caves...
 * To obtain special keys to unlocks gates (Bosses can have custom drops that you drag directly to their inventory)
 * Trolling your players...
@@ -53,17 +53,6 @@ There are so many options to customize the monsters by, that we're only listing 
   * Dropped items + drop chance for each item independently
   * Spawn reinforcements - summon other/more Bosses!
   * Strike lightning
-  * Execute commands! 
-    * For example, you can teleport players back to spawn: Open up your boss' .yml file in bosses/ folder, and set the following:
-
-````yaml
-Death:
-  Commands:
-    - spawn {killer}
-````
-
-
-***
-
+  * Execute commands on death, on spawn or when a Boss reaches a certain health! 
 
 Sounds interesting? Check out [Skills](https://github.com/kangarko/Boss/wiki/Skills) or [Natural Spawning](https://github.com/kangarko/Boss/wiki/Natural-Spawning)!
