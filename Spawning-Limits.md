@@ -12,8 +12,6 @@ You can also set where those limits apply, such as on Boss spawn eggs, the /boss
 
 There's over 15 different conditions you can set to limit spawning your Bosses!
 
-![bb](https://i.imgur.com/BojTpFI.png)
-
 * The delay of each spawn rule (such as only spawn once per 2 hours)
 * Days of the week to spawn
 * Months of the year to spawn
