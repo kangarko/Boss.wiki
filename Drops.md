@@ -1,30 +1,33 @@
-Boss uses an extensive drop system. Everything is customizable via an in-game GUI.
+Boss uses an extensive drop system with drop chances, and PvP drops to players who did the most damage to Boss customizable via an in-game GUI.
+
+## Death settings
+
+![a](https://i.imgur.com/rXsJxK5.png)
+
+You can configure dropped items, dropped experience and Boss reinforcement when a Boss dies.
 
 ## Item drops
-In a nutshell, every drop you want your Boss to have can simply be achieved by dragging your desired item into your Boss drop menu found in his Death settings.
 
-You can also toggle **Vanilla drops**, which means you can disable/enable the drops the Boss would naturally drop, such as bones for skeletons or rotten flesh for zombies.
+![b](https://i.imgur.com/1hWHOEO.png)
 
-![a](https://i.imgur.com/lheRD73.png)
+### Vanilla Drops
 
-## Drop chances
-Each item in the drop menu can have an individual chance ranging from 1% to 100% to be dropped. You can customize this by simply right/left clicking your mouse in the "Edit Chances" mode of the menu.
+You can toggle whether or not vanilla Minecraft rules should make Boss drop items on the floor.
 
-You can also edit the **Edit Quantity** meaning you don't have to click 100 times to achieve 0% drop like a crazy psychopath, instead, you can set the quantity to 20 to only click 5 times.
+### General drops
 
-We also offer **Single drops** mode. In that mode, we evaluate all drops against their chances and stop the drop after the first successful drop, so that only 1 item will be dropped. When this is disabled, we evaluate all items in the menu against their individual drop chances and drop each one that matches.
+Drag and drop items into the container for them to be dropped. Then set their drop chance for each item:
 
-![b](https://i.imgur.com/yABPpUB.png)
+![c](https://i.imgur.com/YHcocoV.png)
 
-## Inventory drops and PvP spreads
-If it's vital that everyone who participated in the kill of your Boss is rewarded, we offer the Inventory Drops option. Instead of dropping the loot on the floor, we give the rewards to every single last player who attacked the Boss.
+### PvP drops to reward players who did the most damage to Boss
 
-![c](https://i.imgur.com/dImcbOy.png)
+You can create so-called "order player drops" and set a time limit. For example, we will register any damage to Boss and when he is killed, reward the top X (for example top 3) players who did the most damage in a configurable time period. 
 
-There are currently two options for that mode - player and time limit. You can specify the amount of last players who will be rewarded, as well as the time in seconds in which they had must cause damage for the boss to be counted.
+You can even reward each of these players completely different items and run commands for them!
 
-![d](https://i.imgur.com/WAeM2EL.png)
-![e](https://i.imgur.com/ajzYANz.png)
+![e](https://i.imgur.com/EoRS08y.png)
+
 
 ## Developer API
 If you are a power user, we offer an extensive API so that you can take over the drop system completely.
