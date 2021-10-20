@@ -11,7 +11,7 @@ When having that annoying error popping in your console, something went unexpect
 
 Many times it will tell what you need to do. Here for example, settings contains a value that cannot be set. I recommend checking the file content on [this website](http://yaml-online-parser.appspot.com/). Other times it might be something else; take a bit of time to read and try to understand the error stack before posting issue. Also make sure your Java version and server version meet minimum requirements.
 
-![Ugly Error](https://i.imgur.com/6rifJcJ.png)
+![Ugly Error](https://i.imgur.com/JSGNC0q.png)
 
 # Before You Report
 1. Give it **ten minutes** and experiment. Either you do it, or I do it. We have limited time on this planet, and I would rather spend it on actual development.
