@@ -2,7 +2,8 @@
 Here is a collection of useful tools and resources that will make it easier for you to maintain both your server and your copy of this plugin.
 
 ## Minecraft
-* [PaperSpigot](http://paper.readthedocs.io). PaperSpigot is a Minecraft server based on Spigot, aiming to provide a high grade of performance and versatility. My personal experience has been extremely satisfying, that is why I am recommending you to check it out.
+* [MineAcademy.org](https://mineacademy.org): Is a training I am doing on coding your own Minecraft plugin. This is a passion project I'm extremely proud of, and over 2,000 people have taken the class and coded their own amazing plugins since.
+* [PaperSpigot](http://paper.readthedocs.io). Paper (formerly PaperSpigot) is a Minecraft server based on Spigot, aiming to provide a high grade of performance and versatility. My personal experience has been extremely satisfying, that is why I am recommending you to check it out.
 * [Color Codes](http://minecraft.gamepedia.com/Formatting_codes). A list of all available color codes that you may use within this plugin.
 * [JSON Generator](http://minecraftjson.com). Very handy JSON generator for your chat that will produce interactive chat messages, for example with elements displaying on clicking or hovering on the message.
 
