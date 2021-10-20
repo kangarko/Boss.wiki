@@ -1,21 +1,21 @@
 This page covers frequently asked questions and provides many tips on making Boss even better. Use CTRL+F to find relevant issues.
 
 ## Can you make animals aggressive / add better AI?
-Yes, you can (since Boss 4)! Just install Citizens and you will be able to enable custom pathfinder in /boss menu > Bosses > Your Boss > Settings > Citizens. Keep in mind this only will affect newly spawned Bosses.
+**Yes, you can (since Boss 4)!** Just install Citizens and you will be able to enable custom pathfinder in /boss menu > Bosses > Your Boss > Settings > Citizens. Keep in mind this only will affect newly spawned Bosses.
 
 ## How can I send custom messages or commands when a Boss dies/spawns/reached certain health threshold?
-Yes, you can! Open your Boss menu > Settings > Commands.
+**Yes, you can!** Open your Boss menu > Settings > Commands.
 
 ## Can I spawn Bosses individually at a certain time?
-Yes, you can! Simply create a spawn rule for the given time in /boss menu > Spawn Rules.
+**Yes, you can!** Simply create a spawn rule for the given time in /boss menu > Spawn Rules.
 
 ## Is it possible to let Bosses spawn if you enter a region?
-Yes, you can (since Boss 4)! Simply create the region using /boss tools and then make a spawn rule using /boss menu > Spawn Rules > Entering a Region.
+**Yes, you can (since Boss 4)!** Simply create the region using /boss tools and then make a spawn rule using /boss menu > Spawn Rules > Entering a Region.
 
 PS: You can also use the [CommandRegions](https://www.spigotmc.org/resources/18001/) plugin with WorldGuard, or even a Command Block to run `/boss spawn` command when a player is nearby or enters the region.
 
 ## Can I only allow using Boss Eggs within a region?
-Yes, using WorldGuard with LuckPerms.
+**Yes, using WorldGuard with LuckPerms.**
 
 If you use [LuckPerms](https://www.spigotmc.org/resources/28140), you can install [ExtraContent](https://github.com/lucko/ExtraContexts) addon and look for "WorldGuard Regions") and simply give `boss.use.spawneregg` permission in that region(s) only.
 
