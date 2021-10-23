@@ -1,6 +1,6 @@
 ## Upgrading
 
-All customers who purchased Boss on Spigot can get a free license to gett Boss updates on MC-Market by [filling a form here](https://mineacademy.org/boss).
+All customers who purchased Boss on Spigot can get a free license to gett Boss updates on MC-Market by [filling a form here](https://mineacademy.org/boss#upgrade).
 
 Boss4 will upgrade your files from Boss3, however because Boss3 was quite limited and we reworked our skills and spawning system completely in Boss4, not everything can be updated automatically. You need to check your console during first boot to see what action you need to take manually.
 
