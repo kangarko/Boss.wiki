@@ -2,7 +2,7 @@
 
 Hello and welcome to the Boss Wikipedia! This documentation covers everything you need to know to successfully setup and use the Boss plugin to its fullest potential.
 
-**ONE OF THE MOST READ ARTICLES IS [COMMON ISSUES](Common-Issues) AND [QUESTIONS AND HOW TO'S](Frequent-Questions-and-Tips), MAKE SURE TO CHECK THEM OUT.**
+**BEFORE OPENING A TICKET, PLEASE SEE [COMMON ISSUES](Common-Issues) AND [QUESTIONS AND HOW TO'S](Frequent-Questions-and-Tips). THEY WILL SAVE YOUR TIME.**
 
 # [Compatibility](Compatibility)
 Before you proceed, know what kind of hardware and software is required to run Boss properly.
