@@ -8,11 +8,14 @@ This page covers the configuration of settings.yml. You can also view the defaul
 
 After the installation, your Boss folder should look like this:
 
-![Boss Folder](https://i.imgur.com/ecNaXdp.png)
+![Boss Folder](https://i.imgur.com/InT5nOf.png)
 
 * **bosses/** - A folder containing individual settings for each Boss.
 * **localization/** - A folder with the message file you can edit to design the plugin to your needs.
-* **spawning/** - A folder with different spawn rules. Do not edit, this is managed through GUI.
+* **locations/** - A folder with locations you create with /boss tools.
+* **regions/** - A folder with regions you create through /boss tools.
+* **spawnrules/** - A folder with different spawn rules. Do not edit, this is managed through GUI.
+
 * **data.db** - Internal database file. This is a machine-generated file, please do not modify.
 * **settings.yml** - The main configuration file.
 
