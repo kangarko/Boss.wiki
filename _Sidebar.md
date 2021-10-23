@@ -4,7 +4,7 @@
 * **[What is Boss](What-is-Boss)**
 * **[Common Problems](Common-Issues)**
 * **[Questions and How To's](Frequent-Questions-and-Tips)**
-* **[Boss 4 vs Boss 3 & upgrading](Boss-3-vs-4)**
+* **[Boss 4 vs Boss 3 & Upgrading](Boss-3-vs-4)**
 
 **Basics**
 * [Installation](Installation)
