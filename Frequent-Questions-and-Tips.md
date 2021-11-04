@@ -3,6 +3,9 @@ This page covers frequently asked questions and provides many tips on making Bos
 ## Can you make animals aggressive / add better AI?
 **Yes, you can (since Boss 4)!** Just install Citizens and you will be able to enable custom pathfinder in /boss menu > Bosses > Your Boss > Settings > Citizens. Keep in mind this only will affect newly spawned Bosses.
 
+## How to change skins for NPC Bosses?
+Change their Alias and their skin will change automatically.
+
 ## How can I send custom messages or commands when a Boss dies/spawns/reached certain health threshold?
 **Yes, you can!** Open your Boss menu > Settings > Commands.
 
