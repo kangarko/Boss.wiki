@@ -3,25 +3,8 @@ Boss contains easy-to-understand developer API that allows you to find and track
 
 ## Importing the API
 
-We host Boss API on guaranteed-availability servers for fair use. Below is an example of importing Boss API into your plugin using Maven. Put the following into your `<dependencies>` section of your pom.xml file.
+Since Boss 4, we no longer host the plugin publicly. Please fill the upgrade form selecting "I made a contribution" and a link to your MCMarket profile here: https://mineacademy.org/boss/#upgrade and we'll add you.
 
-````xml
-<repository>
-    <id>mineacademy-repo</id>
-    <url>https://bitbucket.org/kangarko/libraries/raw/master</url>
-</repository>
-````
-
-And put the following dependency into your `dependencies` section of the same file. Please see https://github.com/kangarko/Boss/releases/ for the latest version.
-
-````xml
-<dependency>
-    <groupId>org.mineacademy.plugin</groupId>
-    <artifactId>Boss-API</artifactId>
-    <version>3.8.0</version>
-    <scope>provided</scope>
-</dependency>
-````
 
 ## All API Classes 
 ![img](https://i.imgur.com/FE9owGu.png)
