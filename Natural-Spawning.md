@@ -2,22 +2,34 @@
 
 Imagine you are digging inside a dark cave, when a suddenly a Boss appears in front of you! Boss support Natural Spawning, so the Bosses you create may (and will!) appear in your worlds, at your will.
 
-## Replacing Vanilla Mobs
+Apart from Boss eggs and /boss spawn command, we offer 4 ways to spawn your Bosses automatically:
+
+There are MANY options you can configure:
+* Create one spawn rule for multiple bosses.
+* Delay (such as every 1 hour)
+* Days, months, time of the real human year (such as spawn every Friday at 18:00)
+* Minecraft time
+* Light level
+* Height (spawn in deep caves?)
+* Require rain and/or thunder to spawn
+* Chance to spawn (such as 0.01% for extra rare spawning) 
+
+### 1) Replacing Vanilla Mobs
 When a monster of the same type is spawned naturally (e.g. Zombie, Skeleton, Wither, ...), there is a chance that it will be transformed into boss (that you configure - see below). This is called Boss Transformation.
 
 But there is a problem... what if your server does not have spawning enabled? What if you wish MORE Bosses? Then use ...
 
-## Spawning At A Given Time
+### 2) Spawning At A Given Time
 
 ![a](https://i.imgur.com/ymqHCQB.png)
 
 Now you can completely customize the real-life day, week, down to the hour and minute when we'll spawn Bosses at predefined locations, such as your dungeons. You can even limit spawning to each Friday at 18:00 when it is a night in the game and raining!
 
-## Spawning When Entering A Region
+### 3) Spawning When Entering A Region
 
 You can also select to spawn a Boss when players enter a certain region, with configurable delay and nearby Boss limit to prevent too many Bosses. Perfect for your new dungeon system!
 
-## Naturally Around Players
+### 4) Naturally Around Players
 Each time (you specify!) we scan arenas around your players and can spawn Bosses around them.
 
 You can cap the max amount of Bosses in the given Spawn Rule, or individually in the Spawning Limits section of your Boss.
