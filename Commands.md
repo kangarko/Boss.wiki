@@ -73,6 +73,10 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 * **Command**: /boss perms
 * **Description**: Browse all plugin permissions.
 
+### Debug commands
+* **Command**: /boss debug
+* **Description**: Compiles your config files into a ZIP. Useful for reporting bugs, you can upload this file from your Boss folder directly to GitHub so we can have a look at your setup and help you faster.
+
 # Boss Regions
 You can create custom regions *only* in which the Boss will spawn. You can read more about it in the Natural Spawning.
 
