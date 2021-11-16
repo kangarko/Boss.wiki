@@ -65,15 +65,15 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 * **Command**: /boss conversation <message ...>
 * **Description**: If for whatever reason you cannot reply to a server's conversation (when specifying a Boss' health, for example), use this command to reply.
 
-### List commands
+### List
 * **Command**: /boss list or /boss ?
 * **Description**: Browse available commands.
 
-### Permissions commands
+### Permissions
 * **Command**: /boss perms
 * **Description**: Browse all plugin permissions.
 
-### Debug commands
+### Debug
 * **Command**: /boss debug
 * **Description**: Compiles your config files into a ZIP. Useful for reporting bugs, you can upload this file from your Boss folder directly to GitHub so we can have a look at your setup and help you faster.
 
