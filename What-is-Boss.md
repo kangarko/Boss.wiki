@@ -54,5 +54,6 @@ There are so many options to customize the monsters by, that we're only listing 
   * Spawn reinforcements - summon other/more Bosses!
   * Strike lightning
   * Execute commands on death, on spawn or when a Boss reaches a certain health! 
+* Keep Bosses in the region (that you create) where they spawned!
 
 Sounds interesting? Check out [Skills](https://github.com/kangarko/Boss/wiki/Skills) or [Natural Spawning](https://github.com/kangarko/Boss/wiki/Natural-Spawning)!
