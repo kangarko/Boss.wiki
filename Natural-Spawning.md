@@ -4,7 +4,8 @@ Imagine you are digging inside a dark cave, when a suddenly a Boss appears in fr
 
 Apart from Boss eggs and /boss spawn command, we offer 4 ways to spawn your Bosses automatically:
 
-There are MANY options you can configure:
+**There are MANY options you can configure:**
+
 * Create one spawn rule for multiple bosses.
 * Delay (such as every 1 hour)
 * Days, months, time of the real human year (such as spawn every Friday at 18:00)
@@ -13,6 +14,8 @@ There are MANY options you can configure:
 * Height (spawn in deep caves?)
 * Require rain and/or thunder to spawn
 * Chance to spawn (such as 0.01% for extra rare spawning) 
+
+> You can even keep Bosses within their spawn region, or create a custom location where they return to when they attempt to escape it.
 
 ### 1) Replacing Vanilla Mobs
 When a monster of the same type is spawned naturally (e.g. Zombie, Skeleton, Wither, ...), there is a chance that it will be transformed into boss (that you configure - see below). This is called Boss Transformation.
