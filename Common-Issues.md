@@ -14,6 +14,8 @@ This page covers common issues and gives you tips on maintaining stability over 
 Use Spawn Eggs to often discover why Bosses are not spawning, we will give you a smart message so you avoid wasting time:
 ![a](https://i.imgur.com/DelmK5F.png)
 
+## Odd creative inventory issues (ViaVersion/ProtocolSupport)
+Unfortunately this is unrelated to Boss but how these packet hacking plugins handle inventories: https://i.imgur.com/L7iKd90.png This is a wontfix for us unfortunately, you'd have to switch into survival or clear your inventory.
 
 ## Boss name doesn't displayed
 Likely caused by a mob stacking plugin. We support StackMob as an exception. If you have another plugin, try contacting their developer. We are nice and give them a free copy so they can integrate with us.
