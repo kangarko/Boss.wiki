@@ -2,6 +2,11 @@
 
 Boss is developed with stability and high performance in mind. It has been coded using highest coding standards optimized to run as efficiently and flawlessly as possible. I aim to provide compatibility for as many systems as possible, while keeping the plugin clean and easy to maintain.
 
+## Incompatible plugins
+SimplePets (or other pets plugins), StackMob, MobStacker (or other mob stacking plugins) and ViaVersion, ProtocolSupport (and other packet hacks) may cause issues with Boss. Review [this](Common-Issues) page for more information.
+
+If you use MythicMobs or other custom monsters plugin, make sure NOT to mix their features with ours otherwise it will conflict (i.e. do not add MythicMobs abilities for our Boss entity).
+
 ## Variants of Bukkit
 
 There are many variants of Bukkit which all do slightly different things that sometimes may be unexpected. Please view the list below to see if your version is compatible.
