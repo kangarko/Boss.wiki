@@ -4,6 +4,9 @@ This page covers common issues and gives you tips on maintaining stability over 
 * **DO NOT USE SPACES IN YOUR WORLDS**, THIS IS UNSUPPORTED
 * **NOTICE IF YOU HAVE SPARK / TOP / MASSIVECORE**: While Boss is greatly optimized plugin, we must spawn Bosses on the main server thread for safety. There is no other way and since we apply lots of properties to Bosses such as attributes, those plugins may display Boss in their statistics. _This can safely be ignored._
 
+## Bosses disabling after restart or losing abilities!
+
+
 ## Bosses are not spawning!
 * Check Spawning Limits for your Boss (/boss menu > Bosses > Your Boss > Spawning Limits).
 * Check if your Spawn Rule has the Boss included, check its delay, chance and other properties.
