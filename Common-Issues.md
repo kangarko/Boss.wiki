@@ -6,7 +6,7 @@ This page covers common issues and gives you tips on maintaining stability over 
 
 ## Bosses disabling after restart or losing abilities / Boss Eggs / Riding broken!
 * **SimplePets or other pets plugins** are known to cause this, you need to exclude your Boss type from them or ask their developer to add an exception for Boss.
-* **StackMob, MobStacker and other mob stacking plugins** will break Bosses, again, contact their author to add an exception for Boss.
+* **StackMob, MobStacker and other mob stacking plugins** will break Bosses, again, contact their author to add an exception for Boss. We have an exception for StackMob to not stack Bosses when spawned.
 * **ViaVersion, ProtocolSupport and other packet hacks** may break Boss Eggs in creative inventory, riding of Bosses, and weird stuff. Always test without those plugins first before reporting issues with Boss.
 
 ## Bosses are not spawning!
