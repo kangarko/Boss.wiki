@@ -4,8 +4,10 @@ This page covers common issues and gives you tips on maintaining stability over 
 * **DO NOT USE SPACES IN YOUR WORLDS**, THIS IS UNSUPPORTED
 * **NOTICE IF YOU HAVE SPARK / TOP / MASSIVECORE**: While Boss is greatly optimized plugin, we must spawn Bosses on the main server thread for safety. There is no other way and since we apply lots of properties to Bosses such as attributes, those plugins may display Boss in their statistics. _This can safely be ignored._
 
-## Bosses disabling after restart or losing abilities!
-
+## Bosses disabling after restart or losing abilities / Boss Eggs / Riding broken!
+* **SimplePets or other pets plugins** are known to cause this, you need to exclude your Boss type from them or ask their developer to add an exception for Boss.
+* **StackMob, MobStacker and other mob stacking plugins** will break Bosses, again, contact their author to add an exception for Boss.
+* **ViaVersion, ProtocolSupport and other packet hacks** may break Boss Eggs in creative inventory, riding of Bosses, and weird stuff. Always test without those plugins first before reporting issues with Boss.
 
 ## Bosses are not spawning!
 * Check Spawning Limits for your Boss (/boss menu > Bosses > Your Boss > Spawning Limits).
