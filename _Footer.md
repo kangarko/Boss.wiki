@@ -1,1 +1,1 @@
-2017 - 2021 © MineAcademy | [Code Own Plugins, Build Unique Servers From The Ground Up](https://mineacademy.org/gf-join)
+© MineAcademy | [Code Unique Minecraft Plugins & Servers In 20 Days](https://mineacademy.org/project-orion?st=github&sc=wiki_boss&utm_source=github&utm_medium=wiki&utm_campaign=boss)
