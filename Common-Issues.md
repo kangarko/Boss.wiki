@@ -1,5 +1,14 @@
 This page covers common issues and gives you tips on maintaining stability over Boss and other Bukkit plugins in general.
 
+
+***
+
+## WildStacker / MobStacker or any other stack plugin may be incompatible! Always try removing it if experiencing issues.
+
+## Purpur / weird server forks tend to remove our Boss tag breaking our entities! Test using [Paper](https://papermc.io) before opening a ticket.
+
+***
+
 ## Bosses disabling after restart or losing abilities / Boss Eggs / Riding broken!
 * **DO NOT USE SPACES IN YOUR WORLDS**, THIS IS UNSUPPORTED
 * **SimplePets or other pets plugins** are known to cause this, you need to exclude your Boss type from them or ask their developer to add an exception for Boss.
