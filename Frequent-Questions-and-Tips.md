@@ -6,6 +6,9 @@ This page covers frequently asked questions and provides many tips on making Bos
 ## How to change skins for NPC Bosses?
 Open your Boss settings > Citizens Settings and change your skin there. You can have a custom skin and a completely different Boss name!
 
+## How can I customize Player or other Citizen bosses (speed control, follow distance, armor toughness?)
+If you have Citizens plugins, enable Citizens integration in your Boss > Settings > Citizens, and you can then customize anything you want and any controller by /npc select while looking at your Boss and then using /npc commands from Citizens plugin for that. 
+
 ## How can I send custom messages or commands when a Boss dies/spawns/reached certain health threshold?
 **Yes, you can!** Open your Boss menu > Settings > Commands.
 
