@@ -31,7 +31,7 @@ Unfortunately this is unrelated to Boss but how these packet hacking plugins han
 
 Also, plugins such as CMI or OpenInv may cause this, always make sure to test without them before reporting issue on our end.
 
-## Boss name doesn't displayed
+## Boss name doesn't display
 Likely caused by a mob stacking plugin. We support StackMob as an exception. If you have another plugin, try contacting their developer. We are nice and give them a free copy so they can integrate with us.
 
 # Common Tips
