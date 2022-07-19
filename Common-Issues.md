@@ -34,6 +34,9 @@ Also, plugins such as CMI or OpenInv may cause this, always make sure to test wi
 ## Boss name doesn't display
 Likely caused by a mob stacking plugin. We support StackMob as an exception. If you have another plugin, try contacting their developer. We are nice and give them a free copy so they can integrate with us.
 
+## Dragon boss behavior issues
+Unfortunately Minecraft vanilla behavior is inconsistent when spawning dragons manually. You can experiment with custom rules to change the spawning phase of the dragon to find another behavior of him.
+
 # Common Tips
 * To use **[color codes](http://minecraft.gamepedia.com/Formatting_codes) using the & character**, put the entire message in quotes (double quotes "" also work). Example: `Random_Message: '&cHello &aworld'`
 * Use `\n` to make a new line. Put the message in quotes. Some systems require different file encoding, see [this](https://github.com/kangarko/Boss/wiki/Use-Right-Encoding) page.
