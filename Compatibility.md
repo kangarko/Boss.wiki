@@ -19,11 +19,11 @@ If you use MythicMobs or other custom monsters plugin, make sure NOT to mix thei
 
 There are many variants of Bukkit which all do slightly different things that sometimes may be unexpected. Please view the list below to see if your version is compatible.
 
-* **Spigot** - Supported, tested.
-* **Paper** - Supported, tested.
-* **Craftbukkit** - Works. Not recommended for 1.7.10 and above.
+* **Paper** - Recommended, supported, tested.
+* **Spigot** - Untested, works but unsupported.
+* **Craftbukkit** - Unsupported as of Minecraft 1.8.8 and later.
 * **(K)Cauldron** - Not tested. May not be compatible.
-* **Other derivatives** - Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised.
+* **Other derivatives (Purpur etc.)** - Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised. If having issues always test with Paper first!
 
 ## Java Version
 **Java 8** or newer version is required. 
@@ -33,6 +33,7 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 
 | Minecraft Version | Compatibility |
 |:-:|---|
+| 1.19.x | Native. |
 | 1.18.x | Native. |
 | 1.17.x | Native. |
 | 1.16.x | Native. |
