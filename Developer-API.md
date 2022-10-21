@@ -24,7 +24,7 @@ BossSkill.registerSkill("YourSkillUniqueName", YourSkillClass.class);
 
 
 ### Creating a new Skill
-Please take a look at the example skill to understand how a Skill should be made. We use open-source library Designer available in our main repository.
+Please take a look at the example skill to understand how a Skill should be made. We use open-source library Foundation available in our main repository.
 
 ```java
 package org.mineacademy.boss.skill;
