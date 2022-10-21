@@ -14,246 +14,183 @@ Where should you start? Use BossAPI to access main API calls and BossSkillRegist
 ## Adding New Skills
 Creating new skills is a simple process that takes two steps. Firstly, you need to create the skill itself. Then, you need to register it within the plugin. **They will appear in the Boss' menu automatically.**
 
+
+### Registering a Skill
+When your plugin enables, register the skill inside of the Boss plugin:
+
+```java
+BossSkill.registerSkill("YourSkillUniqueName", YourSkillClass.class);
+```
+
+
 ### Creating a new Skill
 Please take a look at the example skill to understand how a Skill should be made. We use open-source library Designer available in our main repository.
 
 ```java
-package org.mineacademy.boss.model.skills;
+package org.mineacademy.boss.skill;
 
-import java.util.HashMap;
-import java.util.Map;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
+import org.bukkit.conversations.ConversationContext;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
-import org.mineacademy.boss.api.BossSkill;
-import org.mineacademy.boss.api.BossSkillDelay;
-import org.mineacademy.boss.api.SpawnedBoss;
-import org.mineacademy.boss.util.BossUtil;
-import org.mineacademy.designer.model.ItemCreator;
-import org.mineacademy.remain.model.CompMaterial;
+import org.mineacademy.fo.collection.SerializedMap;
+import org.mineacademy.fo.conversation.SimpleDecimalPrompt;
+import org.mineacademy.fo.menu.Menu;
+import org.mineacademy.fo.menu.button.Button;
+import org.mineacademy.fo.menu.button.StartPosition;
+import org.mineacademy.fo.menu.button.annotation.Position;
+import org.mineacademy.fo.menu.model.ItemCreator;
+import org.mineacademy.fo.model.HookManager;
+import org.mineacademy.fo.model.RangedSimpleTime;
+import org.mineacademy.fo.remain.CompMaterial;
+import org.mineacademy.fo.remain.CompSound;
 
-public final class SkillTeleport extends BossSkill {
+import lombok.AccessLevel;
+import lombok.NoArgsConstructor;
+
+@NoArgsConstructor(access = AccessLevel.PRIVATE)
+public final class SkillEnderman extends BossSkill {
 
 	/**
 	 * How many blocks away from the Boss to look for?
 	 */
 	private int radius;
 
-	/**
-	 * The maximum amount of players to teleport at once.
-	 */
-	private int players;
-
 	@Override
-	public final String getName() {
-		return "Teleport Player";
+	public RangedSimpleTime getDefaultDelay() {
+		return RangedSimpleTime.parse("45 seconds - 2 minutes");
 	}
 
 	@Override
-	public final BossSkillDelay getDefaultDelay() {
-		return new BossSkillDelay("45 seconds", "2 minutes");
-	}
+	public boolean execute(LivingEntity entity) {
+		final List<Player> found = new ArrayList<>();
 
-	@Override
-	public final boolean execute(SpawnedBoss spawned) {
-		final LivingEntity en = spawned.getEntity();
+		for (final Entity nearby : entity.getNearbyEntities(this.radius, this.radius - 1, this.radius))
+			if (nearby instanceof Player && !HookManager.isNPC(nearby))
+				found.add((Player) nearby);
 
-		boolean success = false;
-		int teleported = 0;
+		if (!found.isEmpty()) {
+			Collections.shuffle(found);
 
-		for (final Entity nearby : en.getNearbyEntities(radius, radius - 1, radius))
-			if (nearby instanceof Player) {
-				if (!BossUtil.canBossTargetV2((Player) nearby))
-					continue;
+			final Player target = found.get(0);
 
-				if (teleported > players)
-					break;
+			if (this.getBoss().canTarget(target)) {
+				entity.teleport(target.getLocation());
+				CompSound.ENDERMAN_TELEPORT.play(target);
 
-				nearby.teleport( en.getLocation() );
-
-				sendSkillMessage((Player) nearby, spawned);
-				success = true;
-				teleported++;
+				this.sendSkillMessage(target, entity);
+				return true;
 			}
+		}
 
-		return success;
+		return false;
 	}
 
 	@Override
 	public String[] getDefaultMessage() {
 		return new String[] {
-				"You are now facing the {boss} himself!",
-				"Welcome! {boss} has &cteleported you &7closer!",
-				"Don't run away from me! Fight like a man!"
+				"I was lonely far from you so I wanted to say hey",
+				"Say hey! {boss} has &cteleported itself to you &7!",
+				"I thought we were friends, so here I come!"
 		};
 	}
 
 	@Override
 	public ItemStack getIcon() {
 		return ItemCreator.of(
-				CompMaterial.ENDER_EYE,
-				"Teleport Player",
+				CompMaterial.ENDER_PEARL,
+				"Enderman",
 				"",
-				"Boss will teleport",
-				"distant player to self.")
-				.build().make();
+				"Boss will teleport itself",
+				"to a random player.")
+				.make();
 	}
 
 	@Override
-	public void readSettings(Map<String, Object> map) {
-		radius = (int) map.getOrDefault("Radius", 5);
-		players = (int) map.getOrDefault("Max_Players_At_Once", 2);
+	public void readSettings(SerializedMap map) {
+		this.radius = map.getInteger("Radius", 5);
 	}
 
 	@Override
-	public Map<String, Object> writeSettings() {
-		final Map<String, Object> map = new HashMap<>();
+	public SerializedMap writeSettings() {
+		final SerializedMap map = new SerializedMap();
 
-		map.put("Radius", radius);
-		map.put("Max_Players_At_Once", players);
+		map.put("Radius", this.radius);
 
 		return map;
 	}
 
 	@Override
-	public String[] getDefaultHeader() {
-		return new String[] {
-				"  Radius - How many blocks around should the Boss search for players",
-				"           to teleport them?",
-				"  Max_Players_At_Once - The amount of players to teleport at once"
-		};
-	}
-}
-
-```
-
-### Registering a Skill
-When your plugin enables, register the skill inside of the Boss plugin:
-
-```java
-BossSkillRegistry.register(new SkillTeleport ());
-```
-
-## The Main Class
-```java
-/**
- * The main API class for the Boss plugin.
- */
-public final class BossAPI {
-
-	/**
-	 * The instance of the Boss manager.
-	 */
-	private static final BossManager manager = BossPlugin.getBossManager();
-
-	/**
-	 * Create a new Boss
-	 *
-	 * @param fileName the file name in bosses/ folder
-	 * @return a Boss, or null if not found
-	 */
-	public static Boss createBoss(EntityType type, String fileName) {
-		return manager.createBoss(type, fileName);
+	public Menu getMenu(Menu parent) {
+		return new SkillSettingsMenu(parent);
 	}
 
-	/**
-	 * Remove an existing boss by name
-	 *
-	 * @param name the Boss' name
-	 */
-	public static void removeBoss(String name) {
-		manager.removeBoss(name);
-	}
+	/* ------------------------------------------------------------------------------- */
+	/* Classes */
+	/* ------------------------------------------------------------------------------- */
 
-	/**
-	 * Determines whether or not this item holds a valid Boss spawner egg registered
-	 * within the Boss plugin.
-	 *
-	 * @param item the {@link ItemStack}
-	 * @return if this item holds a Boss
-	 */
-	public static boolean isBoss(ItemStack item) {
-		return manager.findBoss(item) != null;
-	}
+	private class SkillSettingsMenu extends Menu {
 
-	/**
-	 * Determines if the entity is registered within the Boss plugin.
-	 *
-	 * @param entity the {@link Entity}
-	 * @return if this entity is a Boss
-	 */
-	public static boolean isBoss(Entity entity) {
-		return manager.findBoss(entity) != null;
-	}
+		@Position(start = StartPosition.CENTER)
+		private final Button radiusButton;
 
-	/**
-	 * Attempts to find a registered Boss from an entity.
-	 *
-	 * @param entity the entity to search for
-	 * @return a Boss, or null if not found
-	 */
-	public static Boss getBoss(Entity entity) {
-		return manager.findBoss(entity);
-	}
+		SkillSettingsMenu(Menu parent) {
+			super(parent);
 
-	/**
-	 * Attempts to find a registered Boss from an item.
-	 *
-	 * @param item the item to evaluate
-	 * @return a Boss, or null if not found
-	 */
-	public static Boss getBoss(ItemStack item) {
-		return manager.findBoss(item);
-	}
+			this.setSize(9 * 3);
+			this.setTitle("Enderman Skill Settings");
 
-	/**
-	 * Attempts to find a registered Boss directly from its file name.
-	 *
-	 * @param fileName the file name in bosses/ folder
-	 * @return a Boss, or null if not found
-	 */
-	public static Boss getBoss(String fileName) {
-		return manager.findBoss(fileName);
-	}
+			this.radiusButton = Button.makeSimple(ItemCreator.of(
+					CompMaterial.ENDER_PEARL,
+					"Radius",
+					"",
+					"Current: &f" + SkillEnderman.this.radius,
+					"",
+					"How many blocks around",
+					"should Boss look for players",
+					"to teleport itself to?"),
 
-	/**
-	 * Get all active Bosses in the specific world.
-	 *
-	 * @param world the world to look in
-	 * @return the active Bosses in the world
-	 */
-	public static Collection<SpawnedBoss> getBosses(World world) {
-		return manager.findBosses(world);
-	}
+					player -> {
+						new SimpleDecimalPrompt("Enter how many blocks around the Boss will look for players. Current: '" + SkillEnderman.this.radius + "'.") {
 
-	/**
-	 * Get all active Bosses in the specific chunk.
-	 *
-	 * @param chunk the chunk to look in
-	 * @return the active Bosses there
-	 */
-	public static Collection<SpawnedBoss> getBosses(Chunk chunk) {
-		return manager.findBosses(chunk);
-	}
+							@Override
+							protected boolean isInputValid(ConversationContext context, String input) {
 
-	/**
-	 * Get all installed Bosses as unmodifiable list
-	 *
-	 * @return all available bosses
-	 */
-	public static Collection<Boss> getBosses() {
-		return manager.getBosses();
-	}
+								try {
+									final int newRadius = Integer.parseInt(input);
 
-	/**
-	 * Get the list of all {@link EntityType} that the the Boss may be of.
-	 *
-	 * @return a list of all valid Boss' entity types
-	 */
-	public static List<EntityType> getValidTypes() {
-		return Collections.unmodifiableList(BossManager.getValidTypes().getRaw());
+									if (newRadius > 0 && newRadius <= 50) {
+										SkillEnderman.this.radius = newRadius;
+										SkillEnderman.this.save();
+
+										return true;
+									}
+
+								} catch (final Throwable t) {
+									// see getFailedValiationText
+								}
+
+								return false;
+							}
+
+							@Override
+							protected String getFailedValidationText(ConversationContext context, String invalidInput) {
+								return "Invalid radius, enter a whole number between 1-50";
+							}
+
+						}.show(player);
+					});
+		}
+
+		@Override
+		public Menu newInstance() {
+			return new SkillSettingsMenu(this.getParent());
+		}
 	}
 }
 
