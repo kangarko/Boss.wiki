@@ -12,7 +12,7 @@
 * [Configuration](Configuration)
 * [Commands](Commands)
 * [Permissions](Permissions)
-* [New: Variables](Variables)
+* **New:** [Variables](Variables)
 
 **About Bosses**
 * [Customizing Bosses](Customizing-Bosses)
