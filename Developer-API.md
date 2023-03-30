@@ -1,6 +1,9 @@
 ![img](https://i.imgur.com/8IbSez6.png)
 Boss contains easy-to-understand developer API that allows you to find and track Bosses, add or remove Bosses, or edit custom skills
 
+## Checking if entity is a Boss.
+Simply check if the entity has a "Boss_V4" scoreboard tag (or check for metadata of the same tag name if you are on a legacy Minecraft version).
+
 ## Importing the API
 
 Since Boss 4, we no longer host the plugin publicly. Please fill the upgrade form selecting "I made a contribution" and a link to your MCMarket profile here: https://mineacademy.org/boss/#upgrade and we'll add you.
