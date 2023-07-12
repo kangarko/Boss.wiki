@@ -6,8 +6,19 @@ Simply check if the entity has a "Boss_V4" scoreboard tag (or check for metadata
 
 ## Importing the API
 
-Since Boss 4, we no longer host the plugin publicly. Please fill the upgrade form selecting "I made a contribution" and a link to your MCMarket profile here: https://mineacademy.org/boss/#upgrade and we'll add you.
+Since Boss 4, we no longer host the plugin publicly. Just use the downloaded JAR as a systemPath dependency. 
 
+If you are a developer, please fill the upgrade form selecting "I made a contribution" and a link to your BuiltByBit profile here: https://mineacademy.org/boss/#upgrade and we'll add you.
+
+````xml
+<dependency>
+  <groupId>org.mineacademy</groupId>
+  <artifactId>Boss</artifactId>
+  <version>1</version>
+  <scope>system</scope>
+  <systemPath>C:/path/to/your/server/plugins/Boss.jar</systemPath>
+</dependency>
+````
 
 ## All API Classes 
 ![img](https://i.imgur.com/FE9owGu.png)
