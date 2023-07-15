@@ -1,4 +1,4 @@
-NOTICE: For the /boss command help, see [Commands](Commands)
+> NOTICE: For the /boss command help, see [Commands](Commands)
 
 You can configure your Boss to execute custom commands on the following events:
 
@@ -33,3 +33,7 @@ Alongside any typical commands we also support the following special syntax:
 - "discord <channelName> <message>" - (Requires DiscordSRV) Send the specified message to the given Discord channel.
 
 ![aa](https://i.imgur.com/RieObvS.png)
+
+Here is the example in action:
+
+![bb](https://i.imgur.com/sG8Jy16.png)
