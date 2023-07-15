@@ -12,6 +12,7 @@ The following variables require a nearby Boss in the radius configured in settin
 | Variable Name | Description |
 |---|---|
 | %boss_name% | Closest boss' name. |
+| %boss_alias% | Closest boss' alias. |
 | %boss_health% | Closest boss' health. |
 | %boss_top_damager% | Closest boss' top damager player name. |
 | %boss_damage% | Closest boss' top damage. |
