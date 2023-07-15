@@ -28,8 +28,8 @@ You can also set a chance for the command such that it can run rarely or not muc
 
 Alongside any typical commands we also support the following special syntax:
 
-- "tell <message>" - Send all players within 10 blocks' radius the specified message.
-- "broadcast <message>" - Send all players on the server the specified message.
+- "tell <message>" - Send all players within 10 blocks' radius the specified message. Separate multiple lines with |.
+- "broadcast <message>" - Send all players on the server the specified message. Separate multiple lines with |.
 - "discord <channelName> <message>" - (Requires DiscordSRV) Send the specified message to the given Discord channel.
 
 ![aa](https://i.imgur.com/RieObvS.png)
