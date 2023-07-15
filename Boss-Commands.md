@@ -1,0 +1,35 @@
+NOTICE: For the /boss command help, see [Commands](Commands)
+
+You can configure your Boss to execute custom commands on the following events:
+
+1 Boss spawn
+2 Boss death
+3 When a Boss' health goes below a specific value (i.e. less than 10 HP)
+
+![a](https://i.imgur.com/zZF9ics.png)
+
+## Command Variables
+
+We support the following variables inside a command:
+
+- {killer} to replace the Boss' direct killer's name
+- All variables listed [here](https://github.com/kangarko/Boss/wiki/Variables) (replace %% with {}).
+- Plus PlaceholderAPI variables for the killer. I.e. %player_health% will return the remaining killer's health.
+
+## Command Configuration:
+
+You can run the command as the console or with the permissions that the killer player has:
+
+![f](https://i.imgur.com/qoRtIDO.png)
+
+You can also set a chance for the command such that it can run rarely or not much at all.
+
+## Special Commands
+
+Alongside any typical commands we also support the following special syntax:
+
+- "tell <message>" - Send all players within 10 blocks' radius the specified message.
+- "broadcast <message>" - Send all players on the server the specified message.
+- "discord <channelName> <message>" - (Requires DiscordSRV) Send the specified message to the given Discord channel.
+
+![aa](https://i.imgur.com/RieObvS.png)
