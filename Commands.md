@@ -1,6 +1,6 @@
 ![img](https://i.imgur.com/gFtIZE1.png)
 
-This page covers all the available commands for Boss.
+This page covers all the available commands for Boss. For commands you can run when Boss is spawned, dies etc., see [Boss Commands](Boss-Commands)
 
 # How to Use Commands
 To use commands, simply execute them via the console or the in-game chat. Many commands support additional parameters, see below. All commands support tab-completion.
