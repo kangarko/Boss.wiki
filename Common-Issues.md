@@ -1,8 +1,6 @@
 This page covers common issues and gives you tips on maintaining stability over Boss and other Bukkit plugins in general.
 
 
-***
-
 # IMPORTANT:
 
 ## Using stacking plugins?
