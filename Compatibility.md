@@ -2,28 +2,22 @@
 
 Boss is developed with stability and high performance in mind. It has been coded using highest coding standards optimized to run as efficiently and flawlessly as possible. I aim to provide compatibility for as many systems as possible, while keeping the plugin clean and easy to maintain.
 
-***
-
-## WildStacker / MobStacker or any other stack plugin may be incompatible! Always try removing it if experiencing issues.
-
-## Purpur / weird server forks tend to remove our Boss tag breaking our entities! Test using [Paper](https://papermc.io) before opening a ticket.
-
-***
-
 ## Incompatible plugins
-SimplePets (or other pets plugins), StackMob, MobStacker (or other mob stacking plugins) and ViaVersion, ProtocolSupport (and other packet hacks) may cause issues with Boss. Review [this](Common-Issues) page for more information.
+* Pets and stacking plugins may cause issues with Boss, contact their dev team to add exception for us. Review [this](Common-Issues) page for more information.
+* MythicMobs and Boss are mutually compatible as long as you don't try turning a Boss from our plugin into a MythicMob and applying both plugins on the same entity.
 
-If you use MythicMobs or other custom monsters plugin, make sure NOT to mix their features with ours otherwise it will conflict (i.e. do not add MythicMobs abilities for our Boss entity).
+## Recommended plugins
+* We recommend [CoreArena](https://www.mc-market.org/resources/21643/), a minigame plugin that support spawning Bosses during arena fights for enhanced server experience!
 
 ## Variants of Bukkit
 
 There are many variants of Bukkit which all do slightly different things that sometimes may be unexpected. Please view the list below to see if your version is compatible.
 
 * **Paper** - Recommended, supported, tested.
-* **Spigot** - Untested, works but unsupported.
+* **Spigot** - Works.
 * **Craftbukkit** - Unsupported as of Minecraft 1.8.8 and later.
 * **(K)Cauldron** - Not tested. May not be compatible.
-* **Other derivatives (Purpur etc.)** - Boss access minimum server's internals and has several safety mechanisms to prevent data loss. It should work, but we recommend you watch your server logs thoroughly for a few days, just to make ensure no issues are raised. If having issues always test with Paper first!
+* **Other derivatives (Purpur etc.)** - If having issues, use Paper before opening a ticket. Boss access minimum server's internals and has several safety mechanisms to prevent data loss though.
 
 ## Java Version
 **Java 8** or newer version is required. 
@@ -47,8 +41,3 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 | 1.9.x | Native. |
 | 1.8.x | Native. |
 | 1.7.10 | Native. |
-
-## Required plugins
-Boss requires no plugins to run! 
-
-We recommend [CoreArena](https://www.mc-market.org/resources/21643/), a minigame plugin that support spawning Bosses during arena fights for enhanced server experience!
