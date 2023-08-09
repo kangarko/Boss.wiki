@@ -3,9 +3,15 @@ This page covers common issues and gives you tips on maintaining stability over 
 
 ***
 
-## WildStacker / MobStacker or any other stack plugin may be incompatible! Always try removing it if experiencing issues.
+# IMPORTANT:
 
-## Purpur / weird server forks tend to remove our Boss tag breaking our entities! Test using [Paper](https://papermc.io) before opening a ticket.
+## Using stacking plugins?
+
+Boss™ supports StackMob, RoseStacker and WildStacker, but not others (yet). If you are using a popular free stacking plugin simply open at ticket and we'll add support for it, otherwise it will be incompatible.
+
+## Using Purpur / non-Paper forks? 
+
+Weird forks tend to remove our Boss tag breaking our entities! Test using [Paper](https://papermc.io) if having issues before opening a ticket. We are a small dev team and can't test using 159+ forks on the market, I hope you understand.
 
 ***
 
