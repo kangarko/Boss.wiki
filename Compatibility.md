@@ -2,6 +2,9 @@
 
 Boss is developed with stability and high performance in mind. It has been coded using highest coding standards optimized to run as efficiently and flawlessly as possible. I aim to provide compatibility for as many systems as possible, while keeping the plugin clean and easy to maintain.
 
+## WorldGuard
+You can set the 'boss-target' flag to false to stop Bosses automatically targeting players inside regions.
+
 ## Incompatible plugins
 * Pets and stacking plugins may cause issues with Boss, contact their dev team to add exception for us. Review [this](Common-Issues) page for more information.
 * MythicMobs and Boss are mutually compatible as long as you don't try turning a Boss from our plugin into a MythicMob and applying both plugins on the same entity.
