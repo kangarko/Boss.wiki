@@ -2,9 +2,9 @@
 
 You can configure your Boss to execute custom commands on the following events:
 
-1 Boss spawn
-2 Boss death
-3 When a Boss' health goes below a specific value (i.e. less than 10 HP)
+1. Boss spawn
+2. Boss death
+3. When a Boss' health goes below a specific value (i.e. less than 10 HP)
 
 ![a](https://i.imgur.com/zZF9ics.png)
 
