@@ -12,13 +12,13 @@
 * [Configuration](Configuration)
 * [Commands](Commands)
 * [Permissions](Permissions)
-* **New 2023:** [Variables](Variables)
+* [Variables](Variables)
 
 **About Bosses**
 * [Customizing Bosses](Customizing-Bosses)
 * [Skills](Skills)
 * [Boss Spawning](Natural-Spawning)
-* **New 2023:** [Boss Commands](Boss-Commands)
+* [Boss Commands](Boss-Commands)
 * [Drops](Drops)
 * [Spawning Limits](Spawning-Limits)
 
