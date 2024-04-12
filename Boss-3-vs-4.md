@@ -1,8 +1,8 @@
 ## Upgrading
 
-All customers who purchased Boss on Spigot can get a free license to gett Boss updates on MC-Market by [filling a form here](https://mineacademy.org/boss#upgrade).
+**Use Boss 4.11.2 when migrating from Boss 3. It will update your files automatically to its best abilities. You can then install a newer version of Boss 4.x.x.**
 
-Boss4 will upgrade your files from Boss3, however because Boss3 was quite limited and we reworked our skills and spawning system completely in Boss4, not everything can be updated automatically. You need to check your console during first boot to see what action you need to take manually.
+You need to check your console during the first Boss 4.11.2 boot to see what action you need to take manually.
 
 ## Changelog
 
