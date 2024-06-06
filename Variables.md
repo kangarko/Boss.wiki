@@ -20,6 +20,7 @@ The following variables require a nearby Boss in the radius configured in settin
 | %boss_location_y% | Closest boss' Y position. |
 | %boss_location_z% | Closest boss' Z position. |
 | %boss_location_world% | Closest boss' world name. |
+| %boss_{bossName}_respawn_{spawnRule}% | Display the time until the given Boss respawns from the given respawn rule. |
 
 The following variables require the player to have the Region Tool from "/boss tool" and selected a region.
 
