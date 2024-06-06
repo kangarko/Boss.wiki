@@ -28,11 +28,15 @@ But there is a problem... what if your server does not have spawning enabled? Wh
 
 Now you can completely customize the real-life day, week, down to the hour and minute when we'll spawn Bosses at predefined locations, such as your dungeons. You can even limit spawning to each Friday at 18:00 when it is a night in the game and raining!
 
-### 3) Spawning When Entering A Region
+### 3) Respawning After Death
+
+You can create a spawnrule that will respawn the Boss after a certain time has passed after the Boss has died. Even after you restarted the server!
+
+### 4) Spawning When Entering A Region
 
 You can also select to spawn a Boss when players enter a certain region, with configurable delay and nearby Boss limit to prevent too many Bosses. Perfect for your new dungeon system!
 
-### 4) Naturally Around Players
+### 5) Naturally Around Players
 Each time (you specify!) we scan arenas around your players and can spawn Bosses around them.
 
 You can cap the max amount of Bosses in the given Spawn Rule, or individually in the Spawning Limits section of your Boss.
