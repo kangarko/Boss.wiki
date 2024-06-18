@@ -30,6 +30,7 @@ You can run Boss on the following Minecraft versions. Please note that the `x` s
 
 | Minecraft Version | Compatibility |
 |:-:|---|
+| 1.21.x | Native. |
 | 1.20.x | Native. |
 | 1.19.x | Native. |
 | 1.18.x | Native. |
