@@ -30,6 +30,9 @@ Use Spawn Eggs to often discover why Bosses are not spawning, we will give you a
 
 ![a](https://i.imgur.com/DelmK5F.png)
 
+## Console spams with "Named entity X was slain by Y" messages
+Set "settings.log-named-deaths" to "false" in spigot.yml file in the root server folder.
+
 ## Odd creative inventory issues (ViaVersion/ProtocolSupport) / Menu doesn't work properly / Items disappear in the menu!
 Unfortunately this is unrelated to Boss but how these packet hacking plugins handle inventories: https://i.imgur.com/L7iKd90.png This is a wontfix for us unfortunately, you'd have to switch into survival or clear your inventory.
 
@@ -44,6 +47,3 @@ Unfortunately Minecraft vanilla behavior is inconsistent when spawning dragons m
 # Common Tips
 * To use **[color codes](http://minecraft.gamepedia.com/Formatting_codes) using the & character**, put the entire message in quotes (double quotes "" also work). Example: `Random_Message: '&cHello &aworld'`
 * Use `\n` to make a new line. Put the message in quotes. Some systems require different file encoding, see [this](https://github.com/kangarko/Boss/wiki/Use-Right-Encoding) page.
-
-# Discovering Errors
-* If there is a problem with Boss, we log the error to the errors.log file. Check your Boss/ folder regularly for appearance of this file, and report to us if you have any issues.
