@@ -17,7 +17,7 @@ The following variables require a nearby Boss in the radius configured in settin
 | `%boss_top_damager%` | Closest boss' top damager player name. |
 | `%boss_damage%` | Closest boss' top damage. |
 | `%boss_location_x%` | Closest boss' X position. |
-| `%boss_location_y% | Closest boss' Y position. |
+| `%boss_location_y%` | Closest boss' Y position. |
 | `%boss_location_z%` | Closest boss' Z position. |
 | `%boss_location_world%` | Closest boss' world name. |
 | `%boss_{bossName}_respawn_{spawnRule}%` | Display the time until the given Boss respawns from the given respawn rule. |
