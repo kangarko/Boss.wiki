@@ -29,6 +29,7 @@ You can also set a chance for the command such that it can run rarely or not muc
 Alongside any typical commands we also support the following special syntax:
 
 - "tell <message>" - Send all players within 10 blocks' radius the specified message. Separate multiple lines with |.
+- "tell-damagers <message>" - Send a message to all players who damaged the boss. You can use {damager} for each damager's name and {damage} for the damage he did. Example: "tell-damagers &7Hey &6{damager}&7, you dealt &c{damage} damage &7to &a{boss_name}&7!" Separate multiple with |.
 - "broadcast <message>" - Send all players on the server the specified message. Separate multiple lines with |.
 - "discord <channelName> <message>" - (Requires DiscordSRV) Send the specified message to the given Discord channel.
 
