@@ -17,5 +17,5 @@ To use commands, simply execute them via the console or the in-game chat. Many c
 
 # Main Commands
 
-![Boss Commands](https://i.imgur.com/Zwpq8V3.png)
-![Boss Commands 2](https://i.imgur.com/P0ewMBc.png)
+![Boss Commands](https://i.imgur.com/RPuTzIq.png)
+![Boss Commands 2](https://i.imgur.com/4M8RBab.png)
