@@ -30,8 +30,14 @@ Alongside any typical commands we also support the following special syntax:
 
 - `tell <message>` - Send all players within 10 blocks' radius the specified message. Separate multiple lines with |.
 - `tell-damagers <message>` - Send a message to all players who damaged the boss. You can use {damager} for each damager's name and {damage} for the damage he did. Example: `tell-damagers &7Hey &6{damager}&7, you dealt &c{damage} damage &7to &a{boss_name}&7!` Separate multiple with |.
-- `tell-damagers-list <message>` - Works like tell-damagers but instead of sending one message to each damager, it sends a list of all damagers to each player so they see how up you rank compared to other players. In the message, you specify the format. You can use {order} to get the number, {damager} and {damage} as well as other [Boss variables](Variables).
--  `broadcast-damagers-list <message>` - See tell-damagers-list, but we will send the messages to all online players instead of only those who damaged the Boss before he died.
+- `tell-damagers-list <format> or <title>|<format>` - Works like tell-damagers but instead of sending one message to each damager, it sends a list of all damagers to each player so they see how up you rank compared to other players. In the message, you specify the format. You can use {order} to get the number, {damager} and {damage} as well as other [Boss variables](Variables).
+
+You can specify the header title of the messages using |, for example: `tell-damagers-list Who Hurt {boss_name}|&f#{order}. &6{damager} &f- &c{damage}` will make the message look like so:
+
+![a](https://i.imgur.com/ws7NviD.png)
+
+
+-  `broadcast-damagers-list <format> or <title>|<format>` - See tell-damagers-list, but we will send the messages to all online players instead of only those who damaged the Boss before he died.
 - `broadcast <message>` - Send all players on the server the specified message. Separate multiple lines with |.
 - `discord <channelName> <message>` - (Requires DiscordSRV) Send the specified message to the given Discord channel.
 
