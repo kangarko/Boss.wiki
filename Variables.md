@@ -11,8 +11,8 @@ The following variables require a nearby Boss in the radius configured in settin
 
 | Variable Name | Description |
 |---|---|
-| `%boss_name%` | Closest boss' name. |
-| `%boss_alias%` | Closest boss' alias. |
+| `%boss_name%` | Closest boss' name (the same as the file name). |
+| `%boss_alias%` | Closest boss' alias. Colors are supported. |
 | `%boss_health%` | Closest boss' health. |
 | `%boss_top_damager%` | Closest boss' top damager player name. |
 | `%boss_damage%` | Closest boss' top damage. |
@@ -43,7 +43,8 @@ These variables might be used for some messages in localization/ folder for thos
 | Variable Name | Description |
 |---|---|
 | `{player} or {player_name}` | Dude's name. |
-| `{boss_name}` | Boss' name. |
+| `{boss_name}` | Boss' name which equals to its yml file in Bosses/ folder. No colors supported. |
+| `{boss_alias}` | Boss' alias, which can be different from the name. It can be set in Boss menu > Settings > Alias. Colors are supported. |
 | `{ip_address}` | Player's IP address. |
 | `{timestamp}` | A time formatted according to your Timestamp_Format key in settings.yml |
 | `{timestamp_short}` | A time formatted in dd.MM.yyy HH:mm format. |
