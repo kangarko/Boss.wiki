@@ -30,6 +30,11 @@ Use Spawn Eggs to often discover why Bosses are not spawning, we will give you a
 
 ![a](https://i.imgur.com/DelmK5F.png)
 
+## How to give Bosses HEX / RGB colored names?
+Open the Boss menu in "/boss menu" > select Boss > Settings > Alias and edit its alias. 
+
+Use the MiniMessage format such as `"<#123456>My Boss Name"`.
+
 ## Console spams with "Named entity X was slain by Y" messages
 Set "settings.log-named-deaths" to "false" in spigot.yml file in the root server folder.
 
