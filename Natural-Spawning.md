@@ -14,6 +14,7 @@ Apart from Boss eggs and /boss spawn command, we offer 4 ways to spawn your Boss
 * Height (spawn in deep caves?)
 * Require rain and/or thunder to spawn
 * Chance to spawn (such as 0.01% for extra rare spawning) 
+* Region (WorldGuard, Lands, our own region system and many more!)
 
 > You can even keep Bosses within their spawn region, or create a custom location where they return to when they attempt to escape it.
 
