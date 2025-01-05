@@ -11,6 +11,9 @@ Boss™ supports StackMob, RoseStacker and WildStacker, but not others (yet). If
 
 Weird forks tend to remove our Boss tag breaking our entities! Test using [Paper](https://papermc.io) if having issues before opening a ticket. We are a small dev team and can't test using 159+ forks on the market, I hope you understand.
 
+## Citizens API limitations
+If a Boss is linked with Citizens, the other plugin takes care of most of its attributes and features. Unfortunately in some cases this breaks Boss' settings as we are relying on the native Bukkit API. This is NOT a bug in Boss, but rather in the fact that Citizens re-implements vanilla features to be more customizable. You would need to use the /npc command to reconfigure your Boss manually.
+
 ***
 
 ## Bosses disabling after restart or losing abilities / Boss Eggs / Riding broken!
